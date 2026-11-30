@@ -44,6 +44,7 @@ and this project adheres to semantic versioning.
 - Package `userfinder` v0.0.0+a08a9a6 → Updated metadata
 
 ### Fixed
+- `.github/workflows/codeql.yml` - `Initialize CodeQL` and `Perform CodeQL Analysis` pinned different `github/codeql-action` commits (4.39.3 and 4.39.4), which failed every CodeQL run with "Loaded a configuration file for version '4.39.4', but running version '4.39.3'"; both steps now pin the same commit (4.39.4)
 - `build-package.sh` - packages failed at run time with `No module named ...` or `Cannot find module ...` because their dependencies never reached the `.deb`: Python dependencies installed by `pip` are now staged together with the whole dependency tree of the package (and of every distribution installed during the build), skipping files that already belong to a Termux package
 - `build-package.sh` - `npm install -g .` links `lib/node_modules/<name>` to the build folder without installing dependencies; the link was copied as a link (dangling on the device) and the `bin` entry was copied as a plain file, which broke every relative `require`; links are now resolved, `bin` symlinks are kept, missing production dependencies are installed into the staged copy, and the staged npm package is found even when its npm name differs from the package name
 - `build-package.sh` - the Python module launcher used the package name with hyphens (`python3 -m my-tool`) and changed into the library folder; it now looks for the real module folder with `__main__.py`, uses `PYTHONPATH` and no longer changes the current directory
