@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "repository": "https://github.com/djunekz/termux-app-store",
-  "generated_at": "2026-11-30T06:57:46.577331+00:00",
+  "generated_at": "2026-12-01T01:41:58.073698+00:00",
   "total": 87,
   "packages": [
     {
@@ -1019,7 +1019,7 @@
     },
     {
       "package": "pnpm",
-      "version": "12.23.0",
+      "version": "12.25.1",
       "maintainer": "@termux-app-store",
       "description": "Fast, disk space efficient package manager",
       "homepage": "https://github.com/pnpm/pnpm",
@@ -1028,8 +1028,8 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://registry.npmjs.org/pnpm/-/pnpm-${TERMUX_PKG_VERSION}.tgz",
-      "sha256": "6501a897dcfe072e8df2957c94c46f27f71901b28f2e02a167f91e0ac7905859",
-      "recipe_sha256": "7e006baed44feec86d57145327facb48544088b86daea63a18ed03aceec741db",
+      "sha256": "afbe1c8fc39c80df66d6ae92fb7454ef4849b51396dbdc0d21fd9c09680d6369",
+      "recipe_sha256": "9b52e550b73faab72283f5674d64877abbe18139967efaa27bea12941ee3fadb",
       "platform_independent": false,
       "depends": [
         "nodejs"
