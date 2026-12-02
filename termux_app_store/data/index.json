@@ -33,7 +33,7 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://github.com/pystardust/ani-cli/releases/download/v${TERMUX_PKG_VERSION}/ani-cli",
-      "sha256": "60f10c12f2397811d137a76156555803d0913985fe73499dafda1a84771fe917",
+      "sha256": "60f10c12f2397811d137a76156555803d0913985fe9dafda1a84771fe917",
       "recipe_sha256": "9b21298df7547fd867d4636cc94c9ed2499592623295367d5d6da4a57e2ad9b4",
       "platform_independent": false,
       "depends": [
@@ -1019,7 +1019,7 @@
     },
     {
       "package": "pnpm",
-      "version": "12.23.0",
+      "version": "12.25.1",
       "maintainer": "@termux-app-store",
       "description": "Fast, disk space efficient package manager",
       "homepage": "https://github.com/pnpm/pnpm",
@@ -1028,8 +1028,8 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://registry.npmjs.org/pnpm/-/pnpm-${TERMUX_PKG_VERSION}.tgz",
-      "sha256": "6501a897dcfe072e8df2957c94c46f27f71901b28f2e02a167f91e0ac7905859",
-      "recipe_sha256": "7e006baed44feec86d57145327facb48544088b86daea63a18ed03aceec741db",
+      "sha256": "afbe1c8fc39c80df66d6ae92fb7454ef4849b51396dbdc0d21fd9c09680d6369",
+      "recipe_sha256": "9b52e550b73faab72283f5674d64877abbe18139967efaa27bea12941ee3fadb",
       "platform_independent": false,
       "depends": [
         "nodejs"
