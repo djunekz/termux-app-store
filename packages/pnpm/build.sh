@@ -2,9 +2,9 @@ TERMUX_PKG_HOMEPAGE=https://github.com/pnpm/pnpm
 TERMUX_PKG_DESCRIPTION="Fast, disk space efficient package manager"
 TERMUX_PKG_LICENSE="MIT"
 TERMUX_PKG_MAINTAINER="@termux-app-store"
-TERMUX_PKG_VERSION=12.25.1
+TERMUX_PKG_VERSION=12.26.0
 TERMUX_PKG_SRCURL=https://registry.npmjs.org/pnpm/-/pnpm-${TERMUX_PKG_VERSION}.tgz
-TERMUX_PKG_SHA256=afbe1c8fc39c80df66d6ae92fb7454ef4849b51396dbdc0d21fd9c09680d6369
+TERMUX_PKG_SHA256=4eff4ee4b144497f0df99d822e7aa0d3a546fd5880bad155a87365bc7617ed64
 TERMUX_PKG_DEPENDS="nodejs"
 
 termux_step_make_install() {
