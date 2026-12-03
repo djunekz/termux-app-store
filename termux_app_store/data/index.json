@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "repository": "https://github.com/djunekz/termux-app-store",
-  "generated_at": "2026-12-03T16:29:15.192585+00:00",
+  "generated_at": "2026-12-03T22:22:43.101451+00:00",
   "total": 87,
   "packages": [
     {
@@ -1206,7 +1206,7 @@
     },
     {
       "package": "termux-sync",
-      "version": "1.3.9",
+      "version": "1.3.10",
       "maintainer": "@termux-app-store",
       "description": "OpenSource Backup and restore your entire Termux environment across devices.",
       "homepage": "https://github.com/djunekz/termux-sync",
@@ -1215,8 +1215,8 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://github.com/djunekz/termux-sync/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz",
-      "sha256": "68662807dad36d99c156789c5468ba9dc30a6ce29ff9f22d41424fc7c4f5d86f",
-      "recipe_sha256": "d731201e88ba53349e830f01654e03bac7e215ebb26a77b7ef8234340f78dbfb",
+      "sha256": "fffbf369c75016f736cb097fddfd799ca4269391a41869da9a710dd01fc3f13c",
+      "recipe_sha256": "9331a3101d037aff7539fa20aa68604ae9dbbfaa5bbebec87df6e407c3132716",
       "platform_independent": false,
       "depends": [
         "git",
