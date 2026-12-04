@@ -76,6 +76,7 @@ and this project adheres to semantic versioning.
 - Package `uv` v0.13.9 → v0.13.12
 - Package `ani-cli` v5.1 → v5.2
 - Package `dust` v1.2.7 → v1.2.8
+- Package `dnsrecon` v1.6.3 → v1.7.0
 
 ---
 
