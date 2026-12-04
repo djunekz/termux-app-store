@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "repository": "https://github.com/djunekz/termux-app-store",
-  "generated_at": "2026-12-04T00:17:32.682369+00:00",
+  "generated_at": "2026-12-04T13:20:25.292469+00:00",
   "total": 87,
   "packages": [
     {
@@ -412,7 +412,7 @@
     },
     {
       "package": "dnsrecon",
-      "version": "1.6.3",
+      "version": "1.7.0",
       "maintainer": "@termux-app-store",
       "description": "DNS Enumeration Script",
       "homepage": "https://github.com/darkoperator/dnsrecon",
@@ -420,9 +420,9 @@
       "download_size": "Unknown",
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
-      "srcurl": "https://github.com/darkoperator/dnsrecon/archive/refs/tags/1.6.3.tar.gz",
-      "sha256": "7f7e230bb3fae959ff37ac19d1c1deea25089ac6a1bbbbf3b4e26e78ed96bd7a",
-      "recipe_sha256": "fcbbcf5e08882566705e853d9c4e4adc04dfd2171eb6e3141a7fce8d0cca184a",
+      "srcurl": "https://github.com/darkoperator/dnsrecon/archive/refs/tags/1.7.0.tar.gz",
+      "sha256": "e62d56e6976b115a78656eedb7e8b96bb25b0a255a1084dfc446dd412b0de2bc",
+      "recipe_sha256": "06f85cd7a2f283b6d5fe98776743b2d9112147c2e0ced676e69141241ad0aca8",
       "platform_independent": false,
       "depends": [
         "python",
