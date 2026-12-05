@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "repository": "https://github.com/djunekz/termux-app-store",
-  "generated_at": "2026-12-05T06:41:26.887497+00:00",
+  "generated_at": "2026-12-05T07:14:34.964302+00:00",
   "total": 87,
   "packages": [
     {
@@ -1226,7 +1226,7 @@
     },
     {
       "package": "termux-tui",
-      "version": "2.9.5",
+      "version": "3.1.1",
       "maintainer": "@opsonusdh",
       "description": "A futuristic Jarvis-style terminal dashboard for Termux",
       "homepage": "https://github.com/opsonusdh/Termux-TUI",
@@ -1235,8 +1235,8 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://github.com/opsonusdh/Termux-TUI/archive/refs/tags/v${TERMUX_PKG_VERSION}.zip",
-      "sha256": "ae189b47863f724ccddf8ea77de7707a1840a94d613658d5c90b988c13b4adba",
-      "recipe_sha256": "2cb682ba344a79f788d02d9c380a7a1062cf825f728e41ad150b790836e0576d",
+      "sha256": "44c8aa27cc6fe06e062532b302a3cbb3f181eebc2b6bd96c6a3559625043bdd6",
+      "recipe_sha256": "13afebee85373f050a4481ff758beb8d169f5497fa238840949019211e236c57",
       "platform_independent": false,
       "depends": [
         "python",
@@ -1443,7 +1443,7 @@
     },
     {
       "package": "uv",
-      "version": "0.13.12",
+      "version": "0.13.13",
       "maintainer": "@termux-app-store",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "homepage": "https://github.com/astral-sh/uv",
@@ -1452,8 +1452,8 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://github.com/astral-sh/uv/releases/download/${TERMUX_PKG_VERSION}/uv-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "a7045ebd5c321a7682c7e4c0eb7e091ac5ce3596967323c5e408962197f34bfd",
-      "recipe_sha256": "6def5885daeb987667f2f002a01b17ab049be43c0787185b1df23faf893d3bbb",
+      "sha256": "f6eab0649a3544e687ef5ecacac27130054fbbb53251f9bc97302bd10cd95fbe",
+      "recipe_sha256": "32801723233344671ca6158173cbe38379214f77bbe3b628b532101840b3f92a",
       "platform_independent": false
     },
     {
