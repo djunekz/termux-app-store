@@ -15,6 +15,10 @@
 
   "packageRules": [
     {
+      "matchPackageNames": ["github/codeql-action", "github/codeql-action/**"],
+      "groupName": "codeql-action"
+    },
+    {
       "matchUpdateTypes": ["patch"],
       "automerge": false
     },
