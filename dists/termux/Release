@@ -1,0 +1,26 @@
+Origin: Termux App Store
+Label: Termux App Store
+Suite: termux
+Codename: termux
+Components: main
+Architectures: aarch64 arm x86_64 i686
+Description: Official Termux repository by @djunekz
+Date: Fri, 11 Dec 2026 14:09:19 UTC
+MD5Sum:
+ 4ec7d7af5f9dea2b488e0016b2b1f441 43574 main/binary-aarch64/Packages
+ f697962968a2bd675c0bf8cf65d7df68 15886 main/binary-aarch64/Packages.gz
+ 31ba9810d403ecbd8348242d3fb13ad9 27245 main/binary-arm/Packages
+ 3195440ef5821c579cc1d669b0c04dce 10349 main/binary-arm/Packages.gz
+ b85db22bf74695218c0354933b6163cb 33600 main/binary-x86_64/Packages
+ 06c16b1dec925dec2de4bf55e96d8206 11770 main/binary-x86_64/Packages.gz
+ e7f17ecbd05c39cf6d9e2e8f145ed477 27361 main/binary-i686/Packages
+ 723a9d08696526dd5369cca40cca3d94 10344 main/binary-i686/Packages.gz
+SHA256:
+ 1884b87a3757662146aff093bf71c75f883bf692a6e52050d2fb051aef2d771c 43574 main/binary-aarch64/Packages
+ 9e5e9e921db452e1ce310b44c0f7ea59eaf0c8475f52b3d9683496e79baa7cbf 15886 main/binary-aarch64/Packages.gz
+ 4db19c91bbcbd004d5abf8e96106e2523c513a775ef5163c54d52fd064ff6824 27245 main/binary-arm/Packages
+ b15b610e2969594ba2cfac7464be01d2fff0d81b0ca46dafda604c008ce7fc3d 10349 main/binary-arm/Packages.gz
+ 263e6c75d6b4b6657965db5078f359afde54248c825a7a1473ac3492e2804d1b 33600 main/binary-x86_64/Packages
+ a020e4314e43b41035c50dbe70bf16a2413281e4c96eb25e2023a5be3e394003 11770 main/binary-x86_64/Packages.gz
+ 20c398bfb649ef8811638c5473fd463f982e3e39a2fd5fe5afcfe10ed2f80fb0 27361 main/binary-i686/Packages
+ 1d9ff80c426c7145b55a44a1989483fe5c0f12754c785ee9850672bfc272620f 10344 main/binary-i686/Packages.gz

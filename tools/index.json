@@ -1,0 +1,2032 @@
+{
+  "version": "1.0",
+  "repository": "https://github.com/djunekz/termux-app-store",
+  "generated_at": "2026-12-11T08:56:47.366279+00:00",
+  "total": 87,
+  "packages": [
+    {
+      "package": "aichat",
+      "version": "0.30.0",
+      "maintainer": "@termux-app-store",
+      "description": "All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Agents, with access to OpenAI, Claude, Gemini, Ollama, Groq, and more.",
+      "homepage": "https://github.com/sigoden/aichat",
+      "license": "Apache-2.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/sigoden/aichat/archive/refs/tags/v0.30.0.tar.gz",
+      "sha256": "e194cc89afc213a6e3169738221cae641c347421c4f2aacd5d6f4f7cc6edb387",
+      "recipe_sha256": "11caae4bf22377c30ab5e5d7ad5e986ac350874cf2bb3f82b9deddbbd3e8f082",
+      "platform_independent": false,
+      "depends": [
+        "rust"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "ad3ffb60061a20dd43ffa082b500f0c536eb9f9dd5f4ffdf7b754ee814599cd8"
+      }
+    },
+    {
+      "package": "ani-cli",
+      "version": "5.2",
+      "maintainer": "@termux-app-store",
+      "description": "A cli tool to browse and play anime",
+      "homepage": "https://github.com/pystardust/ani-cli",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/pystardust/ani-cli/releases/download/v${TERMUX_PKG_VERSION}/ani-cli",
+      "sha256": "60f10c12f2397811d137a76156555803d0913985fe73499dafda1a84771fe917",
+      "recipe_sha256": "9b21298df7547fd867d4636cc94c9ed2499592623295367d5d6da4a57e2ad9b4",
+      "platform_independent": false,
+      "depends": [
+        "nodejs",
+        "aria2",
+        "ffmpeg",
+        "fzf",
+        "grep",
+        "sed",
+        "wget"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "ec47db1060e200201200c19703b7162a54cd4dce7604132be13e30e1c70a3e85",
+        "arm": "0a63c05e256faa8fe8ab8d5e1ba74734686098d59bf309c37873d2e05f391df8",
+        "x86_64": "7a3640801c5fddbc329e95e6b86ce1095ba6ceee9c44c9f6694d387ed63e1a41",
+        "i686": "d72c6a252c97f57f6f4f1bdf588805041ba8372c4e1353fb616423c3cdc1f7cd"
+      }
+    },
+    {
+      "package": "aura",
+      "version": "0.11.0",
+      "maintainer": "@termux-app-store",
+      "description": "Adaptive Unified Runtime Assistant",
+      "homepage": "https://github.com/djunekz/aura",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/aura/archive/refs/tags/v${TERMUX_PKG_VERSION}.zip",
+      "sha256": "8fc2fa3b596a3148ab222e6d6edc96f53bad82ea92f0d266858eb42792abdd9a",
+      "recipe_sha256": "a79459ca780ae1e462f616ae7a0f01bf6d5cee783175ad0154fbdd759f08ab37",
+      "platform_independent": false,
+      "depends": [
+        "nodejs"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "ec0a0b5b385dd3bca9395c32bd8b507bc0537f277829296b503d855640d47eb2",
+        "arm": "1234d2c0a5233770932b4ac08c6e0525d38a4b7e013fa6bd63723b2fdcb543cc",
+        "x86_64": "0ac9eb9d4bef79765272f720c05f6ce6dc024da640f9b5894454b8b6e4b0254a",
+        "i686": "bb98e72d677f7cf55595c016a4fe294edd5e780fccf0fd47d8ab67961395f624"
+      }
+    },
+    {
+      "package": "auxscan",
+      "version": "0.0.0+4551c2f",
+      "maintainer": "@termux-app-store",
+      "description": "Vulnerability Scanner to automate certain tasks",
+      "homepage": "https://github.com/Gameye98/Auxscan",
+      "license": "UNKNOWN",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/Gameye98/Auxscan/archive/4551c2f418070217a33297bdd981d6fddf1a6492.tar.gz",
+      "sha256": "44c08fa9d4e2d1b2d8bb5bac1118f5915ff801b58d93716214172d859144e11f",
+      "recipe_sha256": "74e0fd2106eb76cbc6f87cac206a6b3d989f7804830604e9f28a4f4cf02b39fa",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "229713eb20763dafab64abfdb298346e55749ebe0554a4714c3be901fbd0076b"
+      }
+    },
+    {
+      "package": "bashxt",
+      "version": "3.0",
+      "maintainer": "@termux-app-store",
+      "description": "basic command, code color, shortcut keyboar, etc information",
+      "homepage": "https://github.com/djunekz/bashxt",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/bashxt/releases/download/v${TERMUX_PKG_VERSION}/bashxt_${TERMUX_PKG_VERSION}_all.deb",
+      "sha256": "12345652b542a95342c61043d426b422f2a1eced944cdaffc70efc782781231e",
+      "recipe_sha256": "02ba21c331a37b60bb6d0d2cd279d0026ee6b8f7018a384a6fc3a0391cace5ab",
+      "platform_independent": false,
+      "sha256_by_arch": {
+        "aarch64": "fadeb013de2a835cacdd889138be7211c71c1f1bac5521bd45aa475ff1d4c86d",
+        "arm": "82b8bbdf0a755633155f62cafcd0c527b80ad3a598ef2cd9eabde5d568545ea7",
+        "x86_64": "24165a53f8f18d7e8f24af367c96188ed1c8eaa596b7d4d0b9a8ae8d9eb7ae02",
+        "i686": "ab7e1dd1ae7a58f0d4795e20d02908f12085e6adddb89ade1498a11a8667b3be"
+      }
+    },
+    {
+      "package": "basic",
+      "version": "1.2.0",
+      "maintainer": "@termux-app-store",
+      "description": "Simulator Terminal learning basic command for beginner",
+      "homepage": "https://github.com/djunekz/basic",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/basic/releases/download/${TERMUX_PKG_VERSION}/basic_${TERMUX_PKG_VERSION}_all.deb",
+      "sha256": "440657aa7347b38f6dd380630f293e496954279829b0cdbd4508fbe5bfdd167d",
+      "recipe_sha256": "db94186c15ff610278679c2cc64fa2a7444cad6624a816ee23948c0fe1c49294",
+      "platform_independent": false,
+      "depends": [
+        "python"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "4e837e24b83f4f48fc7e4135b61a2376d8e1f93c47d4c117184457193e478852",
+        "arm": "25852a1b1d317842c04bc08c5b670b4094d362eac42d82dddf346d08397f8dcd",
+        "x86_64": "f5cb5cfe7cc3f7dfaf35f4ce2a52b43a400234c78e789e32e0ef20eb2ffac8b4",
+        "i686": "5a2fec4f2a1074253d44a094e825bae76fc5564fcaf884ec574a5e3813a67477"
+      }
+    },
+    {
+      "package": "baxter",
+      "version": "1.4.0",
+      "maintainer": "@djunekz",
+      "description": "Encrypt and decrypt files termux",
+      "homepage": "https://github.com/djunekz/baxter",
+      "license": "Apache-2.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/baxter/releases/download/v${TERMUX_PKG_VERSION}/baxter-v${TERMUX_PKG_VERSION}.tar.gz",
+      "sha256": "9afaf26be0c206b15c04225f128a85717c665b66305cef5a2b0dc765863b79f0",
+      "recipe_sha256": "701f763b4ad62a2916002a3014eb2f680ef693c49a78abd7e87bef05c550d52d",
+      "platform_independent": false,
+      "depends": [
+        "nodejs"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "7787761ca9e97c98db589c9b4a564da893773b696776e897e2e305b220ec66b9"
+      }
+    },
+    {
+      "package": "bing-ip2hosts",
+      "version": "1.0.5",
+      "maintainer": "@termux-app-store",
+      "description": "bingip2hosts is a Bing.com web scraper that discovers websites by IP address",
+      "homepage": "https://github.com/urbanadventurer/bing-ip2hosts",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/urbanadventurer/bing-ip2hosts/archive/refs/tags/v1.0.5.tar.gz",
+      "sha256": "0a198af8d7876d7adb9c0517025bd6443d13399a188615a078cf3e45e120f19e",
+      "recipe_sha256": "a7c2eda1decad9e6274c7017f509347408feac85e3a6815e2b4c4e5b245364e8",
+      "platform_independent": false,
+      "sha256_by_arch": {
+        "aarch64": "b18c05da24bf67d918be8e30937fd74cb92e6bc1a77a35f4f57724abcc780578",
+        "arm": "f4b0632b9bb695b46d09791d532ef99a4298d35dd6c3fc65942a1acf22990cfc",
+        "x86_64": "0160e731edba438de5a964602e2fd1dd35b7c79969ebe27174e761ae51bdf27b",
+        "i686": "6ba34f0c020e01df0b16519af102dfbed87b792a36fd0548ef960cc1ed502302"
+      }
+    },
+    {
+      "package": "binwalk",
+      "version": "3.1.0",
+      "maintainer": "@termux-app-store",
+      "description": "Firmware Analysis Tool",
+      "homepage": "https://github.com/ReFirmLabs/binwalk",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/ReFirmLabs/binwalk/archive/refs/tags/v3.1.0.tar.gz",
+      "sha256": "06f595719417b70a592580258ed980237892eadc198e02363201abe6ca59e49a",
+      "recipe_sha256": "89f4e6eb10727d362a20748acc3b65009a46d3f8aac07ff5f39a003274a1390d",
+      "platform_independent": false,
+      "depends": [
+        "rust",
+        "pkg-config",
+        "fontconfig"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "b8ec62a0347dedd93b468dbe67031196b4d7f9188b068e9cd19d8368b00c6c7f"
+      }
+    },
+    {
+      "package": "bit",
+      "version": "1.1.2",
+      "maintainer": "@termux-app-store",
+      "description": "Bit is a modern Git CLI",
+      "homepage": "https://github.com/chriswalz/bit",
+      "license": "Apache-2.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/chriswalz/bit/archive/refs/tags/v1.1.2.tar.gz",
+      "sha256": "563ae6b0fa279cb8ea8f66b4b455c7cb74a9e65a0edbe694505b2c8fc719b2ff",
+      "recipe_sha256": "f5d3306d2dce17f71a2b825388120bd752ebf4b049c1fe03c03e2b22490d4de7",
+      "platform_independent": false,
+      "depends": [
+        "golang"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "5a43a5dc5b63772c21473ec780c854b2543dd85833442d443cdd7e21a63ae77a"
+      }
+    },
+    {
+      "package": "bower",
+      "version": "1.8.12",
+      "maintainer": "@termux-app-store",
+      "description": "A package manager for the web",
+      "homepage": "https://github.com/bower/bower",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://api.github.com/repos/bower/bower/tarball/v${TERMUX_PKG_VERSION}",
+      "sha256": "d54d92c4a12c674e79ed38742bd82b797098c24e67391c963555cf4a23855e01",
+      "recipe_sha256": "2afae370928b60da8e95f88ebe2ae9c2dbd0f39af230368c275a0a4cadc2de98",
+      "platform_independent": false,
+      "depends": [
+        "nodejs"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "c490bd2077561a3786ea4da9d90327b41506cd40132cfa3050b870a8e7e9776d",
+        "arm": "e113dc1a8055b15699df5a84c9a2f709e1641fa8a50ee062dc8e542b0c78052f",
+        "x86_64": "ab7119a8d89c7b0475ede436147d8b6bc8b55f8061905f3140187fa2eaaf182d",
+        "i686": "a6671d3c42dd0c0baa3e77937336fdea2b6b0e52b4a966e46e0d6021848ccc83"
+      }
+    },
+    {
+      "package": "broot",
+      "version": "1.62.0",
+      "maintainer": "@termux-app-store",
+      "description": "A new way to see and navigate directory trees : https://dystroy.org/broot",
+      "homepage": "https://github.com/Canop/broot",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/Canop/broot/archive/refs/tags/v1.62.0.tar.gz",
+      "sha256": "7c3445a6eef45fe67fe2e1f4e0e1f9dca796237d6303615e31b07798cc1716ba",
+      "recipe_sha256": "ffd238fb51cf179204336b19651787fcb2876a92802fe4c1ef84df3e62904836",
+      "platform_independent": false,
+      "depends": [
+        "rust"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "cf4b02765f720915ba07a7aa28899926ccc418979c9e34c2bf2089eaaab963bc"
+      }
+    },
+    {
+      "package": "brutespray",
+      "version": "2.7.10",
+      "maintainer": "@termux-app-store",
+      "description": "Fast, multi-protocol credential brute-forcer. Parses Nmap, Nessus, and Nexpose output to automatically test default and custom credentials across 30+ protocols.",
+      "homepage": "https://pkg.go.dev/github.com/x90skysn3k/brutespray/v2",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/x90skysn3k/brutespray/archive/refs/tags/v2.7.10.tar.gz",
+      "sha256": "0b3b8d98423ada2fdcbd0230d89746459642cc10a6efa8cf1327ee42540e70bb",
+      "recipe_sha256": "84bce6489fb1822975db5c9e995add20034acc9690053d6cefd22a4f28637725",
+      "platform_independent": false,
+      "depends": [
+        "golang"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "061072ab37fb0a86b889bcbd18f69272e53b7c72ff23d699802337deb5e79dd7"
+      }
+    },
+    {
+      "package": "cmseek",
+      "version": "1.1.3",
+      "maintainer": "@termux-app-store",
+      "description": "CMS Detection and Exploitation suite - Scan WordPress, Joomla, Drupal and over 180 other CMSs",
+      "homepage": "https://github.com/Tuhinshubhra/CMSeeK",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/Tuhinshubhra/CMSeeK/archive/refs/tags/v.1.1.3.tar.gz",
+      "sha256": "2e7562c7d9e131cc0a3623922df92fbfd98dd8e8e6b0321002c4fd5e06531249",
+      "recipe_sha256": "06e33ff4ba9db08febbdc515608f9f2529cae95d5fd41760d46b09c3e07e1749",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "eea8e40c49e52fdd8b9fdb165229fcd787854221d44688108c0987604d6d76c7",
+        "arm": "714480ac39646691bf7f73748443ddbc729bcb8be6a2d61a5ca8117c38918ff1",
+        "x86_64": "3f79b0246a931abe9dfe03adcf13f18c6d4d923a6e0689f54ed3ad15ff718b28",
+        "i686": "3adb6d829385fc5101fe11731b3fee83ebbd1ee12086b3645e02a1920548e0a2"
+      }
+    },
+    {
+      "package": "cmsmap",
+      "version": "0.0.0+59dd0e2",
+      "maintainer": "@termux-app-store",
+      "description": "CMSmap is a python open source CMS scanner that automates the process of detecting security flaws of the most popular CMSs.",
+      "homepage": "https://github.com/Dionach/CMSmap",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/Dionach/CMSmap/archive/59dd0e2b3b0c751c6da2b0565374ab83c736b0e6.tar.gz",
+      "sha256": "37644d93c791528c83f069a8c9fee78ebba0527ef1cf35b5752aa5037561fbc2",
+      "recipe_sha256": "9b5f577828c6282a22df70284f7440097070d006316c928a00fbfc742e9634d8",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "65dee1f54f33bc19196bcda15259ad09b402a830024e09f59f701d7a5b94b9ba",
+        "arm": "1c1110101791fc3081f5bce0435b9bbff75c40573bc4c337f714fa4db7fff49d",
+        "x86_64": "053b3aeafef845d749af7eff8048645de3b3ee831a574f0c86fbe23dcd696a55",
+        "i686": "60cb2f5c03a46116a4a88b60a4016244313037a635924850f02db0ef3f172418"
+      }
+    },
+    {
+      "package": "commix",
+      "version": "4.1",
+      "maintainer": "@termux-app-store",
+      "description": "Automated All-in-One OS Command Injection Exploitation Tool",
+      "homepage": "https://commixproject.com",
+      "license": "NOASSERTION",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/commixproject/commix/archive/refs/tags/v4.1.tar.gz",
+      "sha256": "d71e6a98231c2eb434eb9cc1b835523ad5618578309e2f835c40d767f2af79de",
+      "recipe_sha256": "1e755df02af5489b3091106cd71effd6d7cf12095e82d10d72a4b7308682176b",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "627085f1eae14304756d1980ac0d268a4dc3fd5bb18bfbf124551cc303021dff",
+        "arm": "5d49bd34f37b2665a7bf3f52a846b972f78d82bd63a3f994be46255383dbc963",
+        "x86_64": "726c6901b40b5c1e9e31c41a0144076ee92a99031d72f75bf36c1f845766a6f4",
+        "i686": "68d2226ec84ea526345a6783753936a5607431764756b166929584f13274b692"
+      }
+    },
+    {
+      "package": "crowbar",
+      "version": "4.2",
+      "maintainer": "@termux-app-store",
+      "description": "Crowbar is brute forcing tool that can be used during penetration tests. It is developed to support protocols that are not currently supported by thc-hydra and other popular brute forcing tools.",
+      "homepage": "https://github.com/galkan/crowbar",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/galkan/crowbar/archive/refs/tags/v4.2.tar.gz",
+      "sha256": "b65cd4c39e50a4311d075f9c219b2ebb7ba06a48f8e4e5cb0082d48412bcb23d",
+      "recipe_sha256": "8a26779a719603e4a1c6a1348ec5f5677ef20458750085a2ab5f8126c105b499",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "f0648bd7628d63cc2656bdadd043708a7885ff25a439b9974a9267631738184e",
+        "arm": "3c3f0fa342cc8c20ac13581346b3f206433e0d5c39083b40c8bf999df81164d5",
+        "x86_64": "c9e09d3c78bec7d253340f546e8b564f5b446b45df5b84e91a61f3d07908644a",
+        "i686": "8f5e2ab0e63502c4923ec48ccd66a409fea777f008b5c15954f7773651f3592a"
+      }
+    },
+    {
+      "package": "cupp",
+      "version": "0.0.0+b77f1ae",
+      "maintainer": "@termux-app-store",
+      "description": "cupp — auto-packaged by termux-build-init",
+      "homepage": "https://github.com/Mebus/cupp",
+      "license": "UNKNOWN",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/Mebus/cupp/archive/b77f1ae66c10ab2d0fa09c67017949fb5ba187aa.tar.gz",
+      "sha256": "2b88e3df1af6df952dfe6b08d151fe017f527388e35dd44940b4e6bcfc16d918",
+      "recipe_sha256": "3111f19bcb60a9021b1f0d81908afba6bea0b7837fc2fb8bb3cfa2cdac488444",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "94446ca6adbe764738a7468bd0e6edf61389524c862953350b797347edd63698",
+        "arm": "96bd8583b05b55a8a7f4b9dce1f8f5f86240c78a83cc1369cedab4a1d619d5f3",
+        "x86_64": "370182b94a6753ccdb92e53669bc4f7085bca9a8f4dc278be259b5c94245ca91",
+        "i686": "dda9d8dea99de25bdca3efb5826a89489ef19c3d06cbc21707a9047bdb568753"
+      }
+    },
+    {
+      "package": "cybertuz",
+      "version": "1.0.2-2",
+      "maintainer": "@termux-app-store",
+      "description": "Comprehensive Educational Learning Platform for Termux",
+      "homepage": "https://github.com/djunekz/cybertuz",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/cybertuz/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz",
+      "sha256": "bb13587b662be15317a3d32c9f2f8bbfb4b602ff745d201b981c1022e0c7a0f9",
+      "recipe_sha256": "b2ae95c3631faad22bd65a9a04442f38d02d384c3917bd4c708a499193f12fd4",
+      "platform_independent": true,
+      "depends": [
+        "nmap",
+        "python",
+        "whois",
+        "curl",
+        "dnsutils"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "26203bf6e6537bd6081e1a9e4d11dcc095baac771a5aa5d01e7931145754c9d0",
+        "arm": "5740abedd73c4288361521dfff63f480e3bc5fd40cb1deb668d95251c8952201",
+        "x86_64": "0104c6a43c1fdf5c8950a31ff7c722764979bb9b46bf03408d8757528bc04e89",
+        "i686": "98dfcc3b25673ae848747802d15b3cf13059a6ab179938f2add7e6390c2ff005"
+      }
+    },
+    {
+      "package": "dalfox",
+      "version": "3.3.0",
+      "maintainer": "@termux-app-store",
+      "description": "🌙🦊 Dalfox is a powerful open-source XSS scanner and utility focused on automation.",
+      "homepage": "https://dalfox.hahwul.com",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/hahwul/dalfox/archive/refs/tags/v3.3.0.tar.gz",
+      "sha256": "9613d8266b7fa7348829590caed0af567ba7cd0137075add913d8037066dd9dd",
+      "recipe_sha256": "741a2ad95a8f3120b09a04d23cc7ea212d41eb648d8d7a98ad54d16e2b3290ab",
+      "platform_independent": false,
+      "depends": [
+        "rust"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "f5bcab21964fad2811380b1ad75c7b1ee23c88549eb4a01bba9d70c848546fc6"
+      }
+    },
+    {
+      "package": "djangohunter",
+      "version": "0.0.0+a5a715e",
+      "maintainer": "@termux-app-store",
+      "description": "djangohunter — auto-packaged by termux-build-init",
+      "homepage": "https://github.com/6IX7ine/djangohunter",
+      "license": "UNKNOWN",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/6IX7ine/djangohunter/archive/a5a715ee393f463dddf48d1b893eaaede241c58a.tar.gz",
+      "sha256": "1d753e468b7acb3c856079a0316c6c001cf23e36d57134caadb33dbf81ee7ada",
+      "recipe_sha256": "59db48e0226593f1f4d27990b9a6d1b395a684017f7f6207420ac4426e5b698e",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "a93a649033c7f2ed65d23b294b07c5a5776709a9376184690636ca127fba95a1"
+      }
+    },
+    {
+      "package": "dnsmap",
+      "version": "0.0.0+d2f89e0",
+      "maintainer": "@termux-app-store",
+      "description": "fork of http://code.google.com/p/dnsmap/source/checkout",
+      "homepage": "https://github.com/makefu/dnsmap",
+      "license": "UNKNOWN",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/makefu/dnsmap/archive/d2f89e0e97969961d53e2222839cdd079d7b4ed2.tar.gz",
+      "sha256": "65bdf7f1f95df1ba1bb28d0b0be52c40b329df4107d8a3d29895824e511eabe3",
+      "recipe_sha256": "46f35d3264b328498d282a75f090f353777345664d8b72fb3da7ca6a3f525698",
+      "platform_independent": false,
+      "sha256_by_arch": {
+        "aarch64": "71c87a92930af08cb28ecd17bb3bbb1d371641cfae6b2841f0833571364ef988"
+      }
+    },
+    {
+      "package": "dnsrecon",
+      "version": "1.7.0",
+      "maintainer": "@termux-app-store",
+      "description": "DNS Enumeration Script",
+      "homepage": "https://github.com/darkoperator/dnsrecon",
+      "license": "GPL-2.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/darkoperator/dnsrecon/archive/refs/tags/1.7.0.tar.gz",
+      "sha256": "e62d56e6976b115a78656eedb7e8b96bb25b0a255a1084dfc446dd412b0de2bc",
+      "recipe_sha256": "06f85cd7a2f283b6d5fe98776743b2d9112147c2e0ced676e69141241ad0aca8",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "a9255327e062964df98b8f8c9a3e914a172c02f4ea693ec4160edf7c1a4894a8",
+        "arm": "3aa023613fc10367a0f9ed5e94c1b4e46674f2bc9fd87004747fc47c4c4a5028",
+        "x86_64": "00127fe626a56a5f035927e8ab8ac2779e71c0ce6c1b08fb038246c7c17c86bf",
+        "i686": "4271bf3a753671a37cf2d718638312c3f10b51f8cf9510dbc3cac63eeca580b0"
+      }
+    },
+    {
+      "package": "doona",
+      "version": "0.0.0+7a4796c",
+      "maintainer": "@termux-app-store",
+      "description": "Network based protocol fuzzer",
+      "homepage": "https://github.com/wireghoul/doona",
+      "license": "UNKNOWN",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/wireghoul/doona/archive/7a4796cb4b898c251068e64f7524d125d50c8421.tar.gz",
+      "sha256": "b0207257047d7d0c5bcd58052f836560dfe2fac421faef60f6bf642a9c7c5df3",
+      "recipe_sha256": "a445b0d484065b0581e6e29210d263cb7a95b2e31f621c56689536cf9e664117",
+      "platform_independent": false,
+      "depends": [
+        "perl"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "d6b1183814e4d7c03bbbd1a9fcde18ce882d386e091e5933750594cddcb5e531",
+        "arm": "12d530da11228a2ed409164009768ec00d93ab3f1ede3a7f448aed3eed0d7263",
+        "x86_64": "2ef85315637d410daa26e0ee420884e906ff11cbf733fd3308ab9206ea8647d0",
+        "i686": "8b48f7a361720beb128794d1f00ede7341e7cf11570dac61b7bffa535d118360"
+      }
+    },
+    {
+      "package": "dust",
+      "version": "1.2.8",
+      "maintainer": "@termux-app-store",
+      "description": "A more intuitive version of du in rust",
+      "homepage": "https://github.com/bootandy/dust",
+      "license": "Apache-2.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/bootandy/dust/archive/refs/tags/v1.2.8.tar.gz",
+      "sha256": "2df7ea0258025b2061e1a1819ee7fc48b69fbf8c084c5f0e51a457f37695453e",
+      "recipe_sha256": "b3ace00515285c2d7ad7b31565e796dd0a6b186e511c7ec1accde5f29495319e",
+      "platform_independent": false,
+      "depends": [
+        "rust"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "a41cf237d52074500ef10dba273777404ee06f39e630efc0fbff914972d03362"
+      }
+    },
+    {
+      "package": "elpscrk",
+      "version": "0.0.0+53caddb",
+      "maintainer": "@termux-app-store",
+      "description": "An Intelligent wordlist generator based on user profiling, permutations, and statistics. (Named after the same tool in Mr.Robot series S01E01)",
+      "homepage": "https://github.com/D4Vinci/elpscrk",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/D4Vinci/elpscrk/archive/53caddb29512e7c7f06768ef6c9669788ee08e2b.tar.gz",
+      "sha256": "42661eb304d50b8b8036d74b187d790940fc70568abe74b80fc4597454ef634a",
+      "recipe_sha256": "767da5b1d728a02d04c36a8565aade9488ece3d430d27987f576293f15515f7a",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip",
+        "python-psutil"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "57a06001bfa521260f72a4fa85ae3425eadcf53375a20c9adf897ca0498c27ca",
+        "arm": "98940e9adb94be7b9581934e1ddf6e20d9715a03678413009dc25c458021d500",
+        "x86_64": "e799f53d58606029481e4666d87b9a6f6c925adf230cba2e5b97c2ed5f6540ad",
+        "i686": "88bb836859cb7bcffceb73a50e7ed7fb061b2af7f2f864a48d0f892ef353ae15"
+      }
+    },
+    {
+      "package": "encrypt",
+      "version": "1.1",
+      "maintainer": "@djunekz",
+      "description": "ELF binary for file python/python3 with build deb package",
+      "homepage": "https://github.com/djunekz/encrypt",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/encrypt/archive/refs/tags/${TERMUX_PKG_VERSION}.zip",
+      "sha256": "07d954452ed93a1aec029e727da275004bdb67940743a41b357f333b7cc36d5a",
+      "recipe_sha256": "71ed10a7b474a6f3cd99734652ea56fe1e039e75e33110985d2648d461467d52",
+      "platform_independent": false,
+      "sha256_by_arch": {
+        "aarch64": "7e5de5227d81fb143ad1ffd96ebbbb9c2e1dd6db2ea0df6271ad3ee5ed836a12"
+      }
+    },
+    {
+      "package": "eternal-scanner",
+      "version": "2.2",
+      "maintainer": "@termux-app-store",
+      "description": "An internet scanner for exploit CVE-2017-0144 (Eternal Blue) & CVE-2017-0145 (Eternal Romance)",
+      "homepage": "https://github.com/peterpt/eternal_scanner",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/peterpt/eternal_scanner/archive/refs/tags/2.2.tar.gz",
+      "sha256": "104bf52263192824556afbe5aa061b888310dd8de2afc0ee520d456595db884b",
+      "recipe_sha256": "31e6cdb23ea5796265b543609d4402af77d8649126fb968283163454c662ab3c",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "385b139747d38e5ee199e38fcea35f749a4bc96cf7740551ad0f13e3127a517f",
+        "arm": "2065b5db09b85018261d61d13a8520bb6aba2fbde13ce8349bcdcbeb8ef4f038",
+        "x86_64": "f95fe02cec9d8c689b749d29e4ef19588f2c56277bc84fc07606e93a5dc4cba4",
+        "i686": "a1a06de0c93980fe7efc7f041cdfd267e2aece5607fb623fd4825635f08c2ba9"
+      }
+    },
+    {
+      "package": "evilginx2",
+      "version": "3.3.0",
+      "maintainer": "@termux-app-store",
+      "description": "Standalone man-in-the-middle attack framework used for phishing login credentials along with session cookies, allowing for the bypass of 2-factor authentication",
+      "homepage": "https://github.com/kgretzky/evilginx2",
+      "license": "BSD-3-Clause",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/kgretzky/evilginx2/archive/refs/tags/v3.3.0.tar.gz",
+      "sha256": "6d33f0d0b4b569af5207102512945502ed37090879dcf6987322d670912a4133",
+      "recipe_sha256": "7de29ab8c0f3f68835b950dc77f7e5e5566ae38c330da3fb7d97f3ee4910eb48",
+      "platform_independent": false,
+      "depends": [
+        "golang"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "05241598361b85e1428bdf3a20d8adcc5d8520148a08e7223e195ac3436d1067"
+      }
+    },
+    {
+      "package": "fbvid",
+      "version": "0.0.0+3786551",
+      "maintainer": "@termux-app-store",
+      "description": "Facebook Video Downloader (CLI) For Linux Systems Coded in PHP",
+      "homepage": "https://github.com/Tuhinshubhra/fbvid",
+      "license": "UNKNOWN",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/Tuhinshubhra/fbvid/archive/37865517a3f13a53acaf0fbc5dbf02f68bab7a01.tar.gz",
+      "sha256": "de8c174dc5bce8ec4c0af8f9939f6b00635b341fe1e5b78303cad73e3e5c03a7",
+      "recipe_sha256": "44945490ab5fe6642d5f7aafb7bc78562199f87443f9650ee479f7263d9ae864",
+      "platform_independent": false,
+      "depends": [
+        "php"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "b09b9a7d263b747c3332e7c618709d7febfb96ee63c1cd4b238968a32817a3b3",
+        "arm": "e6b723ac77624bea6a72b90d1e669c380469ee80a977ad52d955c4775a36c413",
+        "x86_64": "8df74b57cd180dcf0210c3f2beabfc4a0906c1f3257c8479d09652282bac3382",
+        "i686": "41356ef0ab1a508bc94583e30de1aa82d7183512d68212e86eb4d99cb31249d7"
+      }
+    },
+    {
+      "package": "fd",
+      "version": "10.5.2",
+      "maintainer": "@termux-app-store",
+      "description": "A simple, fast and user-friendly alternative to 'find'",
+      "homepage": "https://github.com/sharkdp/fd",
+      "license": "Apache-2.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/sharkdp/fd/releases/download/v${TERMUX_PKG_VERSION}/fd-v${TERMUX_PKG_VERSION}-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "63ea52cb31586e6d98efa2f06d73d542f16c7d0c4af0f07b579aaf9714cf907a",
+      "recipe_sha256": "9829a5403867cdf2a1247af399ab2df682736b86ce3e2021c7fe398d1542becb",
+      "platform_independent": false,
+      "sha256_by_arch": {
+        "aarch64": "1859d2bfd6a9c08b16d48b37a1125724b7c3d9d2a1ffb24b3ee9883b823a8f14"
+      }
+    },
+    {
+      "package": "fuckshitup",
+      "version": "0.0.0+91e555c",
+      "maintainer": "@termux-app-store",
+      "description": "php-cli vulnerability scanner",
+      "homepage": "https://github.com/Smaash/fuckshitup",
+      "license": "UNKNOWN",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/Smaash/fuckshitup/archive/91e555c704fe48f26b71392c77a658f463014150.tar.gz",
+      "sha256": "5b0931fd97faf4005cb305c05443a01faebe8e601a5b5105a18b23a334c600db",
+      "recipe_sha256": "685f1deb375602aa299ebb1d975ec5163705c04199135e55ba1dc67970bab484",
+      "platform_independent": false,
+      "depends": [
+        "php"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "0188345fa136486a0557a555b9ef25c30181967fad180dabdb37c6a1e37c8264",
+        "arm": "9aac3ae143c66002030190dc12c3d39569859d3787e6f4103bbf16dd9fb92a30",
+        "x86_64": "7c93e043f54663546097c803188d024e98f9aed8a1f0753e705d132e40c431af",
+        "i686": "bb237fc22ff9762466fcec00dc754be19b2c0aae3c73e2178f4280bc2b17ddad"
+      }
+    },
+    {
+      "package": "get",
+      "version": "0.0.0+14b0bc3",
+      "maintainer": "@termux-app-store",
+      "description": "Get is a simple script to retrieve an ip from hostname or vice-versa .",
+      "homepage": "https://github.com/peterpt/get",
+      "license": "UNKNOWN",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/peterpt/get/archive/14b0bc3f922abbe3d11087051b9b9c06f37284f4.tar.gz",
+      "sha256": "4d28e816c7ecbdf3d2a812e3dbd6c7639c7a03eca35e0c01700d0ac46419efe7",
+      "recipe_sha256": "c1df8490f2bab50c308e006f42254fe383332180f0764eaead18e7213fb4664a",
+      "platform_independent": false,
+      "sha256_by_arch": {
+        "aarch64": "e0567cc17624dc15500f06577600ea2accd8ec8378e02d0c407a17b18dbb5489",
+        "arm": "28eb3d3852e2d9d8bc934b015272c7959824853cf0e007e237e217c2c2d828f9",
+        "x86_64": "20a9cb8295435a9c6dc4d999f1b3763848671ecff9bac6a769efe3e789d7151b",
+        "i686": "e56bf1f4cd7dff9aba4609d943c1bf0544061f917cf99e8de43176c8efe52157"
+      }
+    },
+    {
+      "package": "goblinwordgenerator",
+      "version": "0.0.0+6afad56",
+      "maintainer": "@termux-app-store",
+      "description": "Python wordlist generator",
+      "homepage": "https://github.com/UndeadSec/GoblinWordGenerator",
+      "license": "BSD-3-Clause",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/UndeadSec/GoblinWordGenerator/archive/6afad5658e7bda00441428efeb0ae35cc4397302.tar.gz",
+      "sha256": "f5a51887f2551e533bc3ab495bf95d9d4b1d16394cb8a5298e8389d7cd192e61",
+      "recipe_sha256": "5bbadc49fa7ccd57ec67ed329a2598bd732371cfb01e72f7d227a570c10a156a",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "4a6b7ef3539ba57399618479188ecf5d9a49374abe01f6cd2d11d31f87c4c553",
+        "arm": "2a5e398e446516cce60aad7bad34e0c16cccdee3689e9ab6234262ae74afb830",
+        "x86_64": "c14c4269c4e5e04b9f5a1140b82022b70f8c65569451756596862b18e7891b86",
+        "i686": "245209abf74d2c6a09411c118f537f71ce6e02a7d19243931f1d9d26b4fde5f9"
+      }
+    },
+    {
+      "package": "gobuster",
+      "version": "3.8.2",
+      "maintainer": "@termux-app-store",
+      "description": "Directory/File, DNS and VHost busting tool written in Go",
+      "homepage": "https://github.com/OJ/gobuster",
+      "license": "Apache-2.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/OJ/gobuster/archive/refs/tags/v3.8.2.tar.gz",
+      "sha256": "6919232eafbd0c4bbc9664d7f434b6a8d82133aa09f1400341ef6985ceff208a",
+      "recipe_sha256": "44fb0a2ec3310618fa3c581367fb934fe93e4d9224f99a4232d4cf8469c99a4c",
+      "platform_independent": false,
+      "depends": [
+        "golang"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "e64e55abb7a15594484339fee4fde852444de11ce6ffe6cfce5e3b19059df050"
+      }
+    },
+    {
+      "package": "hash-buster",
+      "version": "3.0",
+      "maintainer": "@termux-app-store",
+      "description": "Crack hashes in seconds.",
+      "homepage": "https://github.com/UltimateHackers/Hash-Buster",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/UltimateHackers/Hash-Buster/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz",
+      "sha256": "b6581a0ce55deab0f2fba7c670b00da1e3909bc24db51f0a85d6d47aa8a8cb2c",
+      "recipe_sha256": "bda62c58b54387fa1360a5127df87fad4e454bae5ce2726c4c87d0b61158bd55",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "2762c5ec5b96c034518171cb8fd5f86892dd2652d05867a24ee41ee10240194b",
+        "arm": "34b2bac72e971c40b0b924964d6d0261ccf3574a491e6ca988a44fcfa48bd9b5",
+        "x86_64": "e89881e23dca4dec3574ac97cb609eb1ffdc2ac76d2e1a35dbdd85a5edc7df4f",
+        "i686": "fd5f29b9fa79b649b17394dd132b26f9988aae0fd8b51044e88fbcc1016488e5"
+      }
+    },
+    {
+      "package": "holehe",
+      "version": "0.0.0+14da70f",
+      "maintainer": "@termux-app-store",
+      "description": "holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information on sites with the forgotten password function.",
+      "homepage": "https://github.com/megadose/holehe",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/megadose/holehe/archive/14da70f588538936b20d238783c5e28a0772a2b3.tar.gz",
+      "sha256": "4a69a7c7d5e65bc66f0bf990b3fdeae258074665359f7b6c3b3c12965ed69891",
+      "recipe_sha256": "1a1d3e6b7e72a773151d6595454884233453095d362e607f816d1a7d622dcfbc",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "d5a62b626579a143371d513586ae9b4da0fbf02402256f045dc366cafd227fdd",
+        "arm": "fef70a160689817ea924ad24de3a20939c6bec6e02278e49e0df3d921e194e79",
+        "x86_64": "1fad3fa15bb3f59a59bb0902b1e240cc0700009829d5fd808f60d75c9533accc",
+        "i686": "bb6fa94780cff024717bbb14cb56c42b8c5f0122862ec9152d4d445a2c9ba838"
+      }
+    },
+    {
+      "package": "ht-wps-breaker",
+      "version": "0.0.0+e218bdf",
+      "maintainer": "@termux-app-store",
+      "description": "HT-WPS Breaker (High Touch WPS Breaker)",
+      "homepage": "https://github.com/SilentGhostX/HT-WPS-Breaker",
+      "license": "UNKNOWN",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/SilentGhostX/HT-WPS-Breaker/archive/e218bdfa34364eabe6de2e982264451d2c597ff5.tar.gz",
+      "sha256": "867c609f5abbe16e64721d559e6615411dd09c45abc834e4c98dd9755093048d",
+      "recipe_sha256": "12a6f9598509a4e23a077fa7dcb07b95ed5a969618a70ef476d440836f79018f",
+      "platform_independent": false,
+      "sha256_by_arch": {
+        "aarch64": "71aa4495232022478a851673766744f4f7caa927bb45a26ff2632b18c2540897",
+        "arm": "7c3b89e12314858ecccb706027a5591eb1b01ccdf2fe85745648ef012a29b98b",
+        "x86_64": "02f90c87b64b3b8ad5105fc87133256ffd6e1a5b3665e7c7126d5ad5f8a71964",
+        "i686": "79bbc75387db4a5e408ff8c1a1b9da338bcfee55ea3b5a36fcd7fa51f76aaf9a"
+      }
+    },
+    {
+      "package": "hunner",
+      "version": "0.0.0+5e46a45",
+      "maintainer": "@termux-app-store",
+      "description": "Hacking framework",
+      "homepage": "https://github.com/b3-v3r/Hunner",
+      "license": "UNKNOWN",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/b3-v3r/Hunner/archive/5e46a4532469df816e0a4329671cb76fb1300d74.tar.gz",
+      "sha256": "e6f6ebfae6e0c442fb4d6c489c72b9d446fc2e87d08e9acc5a6a3b5d5151c278",
+      "recipe_sha256": "76ab549252da7c9bc86b83103122a0c5d3a8827896e01071befdc2afeec46a5b",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "067caa704b7086f831e93d899b23df568028ffd761363299fc4d7b931bc3f262",
+        "arm": "ca7c92a933968f023da2cc7f786e509622c10efefc829430f0c4518a5616225b",
+        "x86_64": "0637f5cf8fca7d1e016a867d8ff6f43129418b0b152d76ebc37ad16b839b4ae4",
+        "i686": "caaff3f2c3eede55d06d09567b4effb9ab3e8b5c274b284e5b287fd8eca8172f"
+      }
+    },
+    {
+      "package": "impulse",
+      "version": "1.0.0",
+      "maintainer": "@termux-app-store",
+      "description": "Denial-of-Service ToolKit with multiple attack methods",
+      "homepage": "https://github.com/LimerBoy/Impulse",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/archive/releases/download/v${TERMUX_PKG_VERSION}/impulse.tar.gz",
+      "sha256": "d03e1a4c74a09b63900ffd1bc889bbc8f5720b83914b1a2fdd5453fb23a63c18",
+      "recipe_sha256": "c77243a6fb9ba8d31ef9038c726279a5ffbd9876beef6b2a42e0aff388a1fc0c",
+      "platform_independent": true,
+      "depends": [
+        "python"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "00db88c21bd4f517353cc258d7ffd0fcf54736fa8f35680f21c5da9a6411d6ae",
+        "arm": "8d7b869f4de6560c6dde592568e147d18b41e9d627bac6764329fa378f0d9bb8",
+        "x86_64": "c76561f4adb40ef9d7d562d532848f5b6b93ac3b7a9316ca3a983063311448d6",
+        "i686": "5c479f70e5aac5691dcab3712f7853bbae4814333f65a1bb188b4a73c1bded39"
+      }
+    },
+    {
+      "package": "infoooze",
+      "version": "1.2.2",
+      "maintainer": "@termux-app-store",
+      "description": "A OSINT tool which helps you to quickly find information effectively.",
+      "homepage": "https://github.com/devxprite/infoooze",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://api.github.com/repos/devxprite/infoooze/tarball/v1.2.2",
+      "sha256": "4a02d4b6e878f9abb76d340574199bf4b6bf4eb0edb252e7eb6967903e121d62",
+      "recipe_sha256": "c715257f4705509466b6e79663f32b1f311cc1a2c196a67d90b6b5cc22ba3e90",
+      "platform_independent": false,
+      "depends": [
+        "nodejs"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "75db3cb85f5c7368cba6cecc8d2cb496a807d93e032a855272b9a25bd28e33f9",
+        "arm": "0ea03d0cc90660bcc733dcac77367a27b5849e069535970ff517a024f3c8a7c5",
+        "x86_64": "cceabc2c1b1fd42bdf31beab9a3eeb7b6f5e4b8bdde3d567ede9dd0f1e1356e6",
+        "i686": "e2ac07d40937921cb5316aad6f1bf7d7a4dca9840b1255d1e5455d71118bf413"
+      }
+    },
+    {
+      "package": "instareporter",
+      "version": "0.0.0+c8e1527",
+      "maintainer": "@termux-app-store",
+      "description": "Instagram Mass Reporting Tool",
+      "homepage": "https://github.com/muneebwanee/InstaReporter",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/muneebwanee/InstaReporter/archive/c8e15277c0481f2cefa339b03818c412c0ab3186.tar.gz",
+      "sha256": "d0f3a77fd24ff76e72d3274104d4993f687fbc6f4117754e6ce1ff121372921f",
+      "recipe_sha256": "a34d7d8d95414223a4a6ba674ecf7db3d2730219dd3c91437a05f6a5d3272f4f",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "2b914a1a277e9bf41f8ccb83be77764a169bb3df74f55e80ebb6a7dff1746965",
+        "arm": "134cd67df8928b4fa91868250ccb2c29ab65644f1342fb1fb8012faf753bae40",
+        "x86_64": "dd5183f4577beb3f0845eea75feeeb44d2f141bf6e67a3b36d26d31da2eb5261",
+        "i686": "b7423e56d6fbd719a0378ede3c1db9f4833c99ac6e6c5bbf134797a68f32363e"
+      }
+    },
+    {
+      "package": "ip-tracker",
+      "version": "0.0.0+728535e",
+      "maintainer": "@termux-app-store",
+      "description": "Track anyone's IP just opening a link!",
+      "homepage": "https://kasroudra.github.io/IP-Tracker",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/KasRoudra/IP-Tracker/archive/728535ebc14e650d5309f72ee5d78b2d194e7649.tar.gz",
+      "sha256": "28ca93cebf7cd59e76c9eb798f119bb594f633130d9f1d2c5c9d953a5e2a4a09",
+      "recipe_sha256": "f3b0a19b26adde71ba622b6b14e5c34e0307c5da6006a860b32b07fc9b46cde9",
+      "platform_independent": false,
+      "sha256_by_arch": {
+        "aarch64": "3d35b4d07e49adf0576059ace20c59ff7faeaabcd2150c67d1a332f07f418e68",
+        "arm": "1b2d0bb166cac5dcedf93bf8d8bbd7d792b25e45c55f50ed437e260734d1988b",
+        "x86_64": "8748486420af63aa8bb9a990862bb49957a6ba6c7189d5fc2860b44859d1c485",
+        "i686": "a4cc5c2e6bdabfe46da778bb4aa74b37b1e9c4197e0585b6de38b2eb67cbc52e"
+      }
+    },
+    {
+      "package": "ipgeolocation",
+      "version": "2.0.4",
+      "maintainer": "@termux-app-store",
+      "description": "Retrieve IP Geolocation information",
+      "homepage": "https://github.com/maldevel/IPGeoLocation",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/maldevel/IPGeoLocation/archive/refs/tags/2.0.4.tar.gz",
+      "sha256": "fabc086113f89f9e8fe1ed7fbfec776780d43df63c67401c48b8f36948fa9ecb",
+      "recipe_sha256": "ce6e53d9a71490a671b77725b0a583ab4e72345289d456151527a6b8afedd2f5",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "743dde51081acf5c35777974930d641dfaef1a58b8be4f4518ca5f09b2525e71",
+        "arm": "c798fac39254510d1dce69b252e156f567e133619c7ac062d27a6ed880ee19a7",
+        "x86_64": "0e9d074082b574c05981644c6a45daa6da5fa0f254e7ccef28f9925a6656b2be",
+        "i686": "9967b086a999a44d4205a41f44331e36fd21e51527c1d784aca6a8dbe880c4f0"
+      }
+    },
+    {
+      "package": "killchain",
+      "version": "0.0.0+fef616f",
+      "maintainer": "@termux-app-store",
+      "description": "A unified console to perform the \"kill chain\" stages of attacks.",
+      "homepage": "https://github.com/ruped24/killchain",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/ruped24/killchain/archive/fef616f66ae18b9855cdd7f58a586551fcd3cdcb.tar.gz",
+      "sha256": "c6b0bd9887ca2bb9ded7084ec7a3e907d5625c272de1df6db92789461323c609",
+      "recipe_sha256": "e4c97fe1827004100103ed1db47abe28d63c6d7a46795894e432a801802c61f0",
+      "platform_independent": false,
+      "depends": [
+        "python"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "146ec38b5384734296db6d2f1daa9a4f297433b8d9a6c902b9e83ef91e248dc3",
+        "arm": "81d29deb082de2751636d7ddfd20063bbcc0f3fc11639cfb3d4a1bcd619dcbcb",
+        "x86_64": "5966ca2fef84ed538ca66ad20dda760245e28a76b7d1fd4d43c76d826513d130",
+        "i686": "28e11be8fab6045de1d401d4c6827f0ab94f99c7812ee385c159e55843dd666c"
+      }
+    },
+    {
+      "package": "lalin",
+      "version": "0.0.0+ab55979",
+      "maintainer": "@termux-app-store",
+      "description": "this script automatically install any package for pentest with uptodate tools , and lazy command for run the tools like lazynmap , install another and update to new #actually for lazy people hahaha #and Lalin is remake the lazykali with fixed bugs , added new features and uptodate tools . It's compatible with the latest release of Kali (Rolling)",
+      "homepage": "https://github.com/Screetsec/LALIN",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/Screetsec/LALIN/archive/ab559794057a31ba9e38a4200073e5ca2d1f429a.tar.gz",
+      "sha256": "482d6f88dbf07f82693372ddcea0444779b67f525d65fc50cb45be0c4aa1128a",
+      "recipe_sha256": "76982b8be754a46afd5b73c1366deb1536d326878c1b389707d04ab110b7ad82",
+      "platform_independent": false,
+      "sha256_by_arch": {
+        "aarch64": "df73d90ad1cef8c7ae9f8b91e3fdd55795deb8c4fd52ef21155ef5196890e75c",
+        "arm": "fb2af5785346bfa1bd272f0c58b48a1a825c3477bf843b0817d47ee0b35fd87e",
+        "x86_64": "090eaf26e372c57fae5085e3105d29bd0566860be4fe6fc60dfd76d4703f803b",
+        "i686": "705934678e281d89c71567eaa3e3096217a61ecee5bdf673866088decbf2983c"
+      }
+    },
+    {
+      "package": "lazymux",
+      "version": "0.0.0+3b4e747",
+      "maintainer": "@termux-app-store",
+      "description": "termux tool installer",
+      "homepage": "https://github.com/Gameye98/Lazymux",
+      "license": "UNKNOWN",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/Gameye98/Lazymux/archive/3b4e747e1bdd10f1240f78018ac8ee6fff6d0379.tar.gz",
+      "sha256": "d30e4ee4e6490b2e6fa288a03f3120426d6bdea53c0f7a04f7d7ec7815e8a5e0",
+      "recipe_sha256": "46f6a578048341866a3233a21ce3829340baa683f6e987f73ec18093884a916a",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "1762d8a32b4275bf14f0ec785b259c2b809a0928662029578672ea763ca727fb",
+        "arm": "b6416f818eff3d58bbd6f2b73cbde954b7ef53adf7e28f81847b06e2f9d0c38a",
+        "x86_64": "ced647aa5fd25caadc7952717202d42701cc301263d5fe1302d76431c721a76f",
+        "i686": "664cfa0c8e1a0b4653b6dd02bab047f3ee947e17bf472809bf1a8ac57687fa32"
+      }
+    },
+    {
+      "package": "leaf",
+      "version": "1.29.3",
+      "maintainer": "@termux-app-store",
+      "description": "Terminal Markdown previewer — GUI-like experience.",
+      "homepage": "https://leaf.rivolink.mg",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/RivoLink/leaf/archive/refs/tags/${TERMUX_PKG_VERSION}.tar.gz",
+      "sha256": "6d7343042c072f0065d4357666aa3530a3fce03d79cea7378fe20e816e2b5240",
+      "recipe_sha256": "46e12ae5bae157ed08bcd0ab6a3f85da1455eee7681e4cac8a4974edec461e23",
+      "platform_independent": false,
+      "depends": [
+        "rust",
+        "bash"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "ecd839ce22e5235d2f2521a5a0471ae7fd898b3061cff23b0cff67984988b2ad"
+      }
+    },
+    {
+      "package": "lux",
+      "version": "0.24.1",
+      "maintainer": "@termux-app-store",
+      "description": "Fast and simple video download library and CLI tool written in Go",
+      "homepage": "https://github.com/iawia002/lux",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/iawia002/lux/releases/download/v${TERMUX_PKG_VERSION}/lux_${TERMUX_PKG_VERSION}_Linux_arm64.tar.gz",
+      "sha256": "479b09290b8ddda43c994ec5685649eb4635f4bd24ff24e494eddaae473879d7",
+      "recipe_sha256": "8df25e3c38390e0ba591c53cac3f7074b8d00ad19fa205b08a2e399c6ad3e0db",
+      "platform_independent": false,
+      "sha256_by_arch": {
+        "aarch64": "fb9c0ce7788f1fd42022c25efe9aa8c8a5eb3762bc5cc485e68ce1615a38083a"
+      }
+    },
+    {
+      "package": "merlin",
+      "version": "1.1.5",
+      "maintainer": "@termux-app-store",
+      "description": "Analyst website vulnerabillity scanner",
+      "homepage": "https://github.com/djunekz/merlin",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/merlin/archive/refs/tags/${TERMUX_PKG_VERSION}.tar.gz",
+      "sha256": "b0aad1281ba139f39b81be912237fc2f76e586bf5f0b89a7bac2918baeddbb00",
+      "recipe_sha256": "726be907bf86672de143167a90e3862ef1378baf26e4c4d734ac8a6248ad951a",
+      "platform_independent": false,
+      "sha256_by_arch": {
+        "aarch64": "6b26cab9a4a761ecfbb30bf081151adc1ab6fad9ffdfcfe17940f1c8b3b88bbe",
+        "arm": "886aa4bb3999bde81fa962ec782d342e08d3c91c3ce552bc123c2f01d76b1196",
+        "x86_64": "b02443a2c807b8934da025cebb5c4ed2b196558d4ce0e246381ce595e5cde27d",
+        "i686": "e30b284b8336076627399b171bfcc31309f7f1a05121a6cb0ae456502461e430"
+      }
+    },
+    {
+      "package": "miflasher",
+      "version": "2.0.4",
+      "maintainer": "@termux-app-store",
+      "description": "A lightweight CLI tool to flash and manage Xiaomi firmware packages (Fastboot/ROM) easily and safely",
+      "homepage": "https://github.com/djunekz/miflasher",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/miflasher/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz",
+      "sha256": "acd4d7af7b302fdec83a3d6e13f9f009c99b22be8b7872f7755dd39f400a84eb",
+      "recipe_sha256": "19c804297a568a978bb3090a6c58b96cb35437eae6a528e38845708399d0909e",
+      "platform_independent": false,
+      "depends": [
+        "brotli",
+        "libc++",
+        "liblz4",
+        "termux-api",
+        "zlib",
+        "zstd"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "f8dcb2fba02b38700b95d2606317e30a40032be8f0e88d851bccf1437905c5c6",
+        "arm": "dce4410c7f9541749fe934bb941e13500591998c744c54440389803837d7120d",
+        "x86_64": "3c6f7576260424651571963715aebd489b5d78c03cd7d7cc48e6bb2a24d57b77",
+        "i686": "9ea24bb470d187cb26107af3c5d1dd3c2f0d66bc58adb5fbfbbdb5fadd11e7f4"
+      }
+    },
+    {
+      "package": "orchat",
+      "version": "1.4.6",
+      "maintainer": "@termux-app-store",
+      "description": "A powerful, feature-rich command-line interface for interacting with AI models through OpenRouter.",
+      "homepage": "https://github.com/oop7/OrChat",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/oop7/OrChat/archive/refs/tags/v1.4.6.tar.gz",
+      "sha256": "fbe070754e2d66c3f724e496241975f0cd4e209c7c590cca395c38cabd3b65ae",
+      "recipe_sha256": "faeb6c9d72a4fe96b903be640b7e0016204a638fcf1b1e652bbc2021b75e4d38",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "e09cfbd6ab46d15da936ee54acf144b62f365bf388176cd7b7e372a9ddcc45b6"
+      }
+    },
+    {
+      "package": "padrelivio",
+      "version": "1.0.0",
+      "maintainer": "@enrilinux",
+      "description": "ASCII art of Padre Livio Fanzaga",
+      "homepage": "https://github.com/enrilinux/padrelivio",
+      "license": "Public Domain",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/enrilinux/padrelivio/archive/refs/tags/v1.0.0.tar.gz",
+      "sha256": "bb24ca52056bf8ee66b0b696d948647c19dc9c20d37e9e36fe915b254540bf10",
+      "recipe_sha256": "ab16f2c2f4cdcb0fee2f8ab9847205e5c624fec229626202000c9ce38db3b8dd",
+      "platform_independent": true,
+      "sha256_by_arch": {
+        "aarch64": "4a97ca29bff6db15cab3e0920e1d846836ee0e8934338a907e56a0c596fcbf9e",
+        "arm": "55348262831905fb736787ee4215238c36814cc6be2d308ba66ac0899cb68f12",
+        "x86_64": "0a3889d53d144877d24af4a2fcb2ea8a8a26637b44daf73c96b8c44be7222e58",
+        "i686": "19220951a25d801b26a9125ec407c502ed54bb0f6a438cb9c16b8edd605a7bbf"
+      }
+    },
+    {
+      "package": "parsero",
+      "version": "0.0.0+e5b585a",
+      "maintainer": "@termux-app-store",
+      "description": "Parsero | Robots.txt audit tool",
+      "homepage": "http://www.behindthefirewalls.com/",
+      "license": "GPL-2.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/behindthefirewalls/Parsero/archive/e5b585a19b79426975a825cafa4cc8a353cd267e.tar.gz",
+      "sha256": "1780ddf21a5e51ef192529e108be10d516df7ad3a6822676b49abe36415259ef",
+      "recipe_sha256": "afe6d47dee843cb2dc975b6ab50c65044677d553d1416704693b30415111931f",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "04f4e39a824b6d0125cfe7c1509f1dc3d5b1315c95d156db2bf5c9961ab08d66",
+        "arm": "fd8214a8083a10dc40c368d94d4781aae181b8bebe77e704f78cf46808503f31",
+        "x86_64": "9a3305a7dfb779dedbe161e6afdec57575dc780a22ad757b723438fc1385b3ce",
+        "i686": "8d19c8318565212902e821caefecff16c42fce9478522957068d84445bdfcfe6"
+      }
+    },
+    {
+      "package": "photon",
+      "version": "1.3.0",
+      "maintainer": "@termux-app-store",
+      "description": "Incredibly fast crawler designed for OSINT.",
+      "homepage": "https://github.com/s0md3v/Photon",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/s0md3v/Photon/archive/refs/tags/v1.3.0.tar.gz",
+      "sha256": "99a8bc0f52b46a37acd8e0877ea4231ea7b3d9f8b603c90c6641837117d7666f",
+      "recipe_sha256": "4b0b45da2a5eacebe06c51fae1fd563f0e0714d6ccc9465e358b35712995635f",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "c59d556a6d20fbe66eff6f8bf090d7b64f36b9ffc3fbfde69da4e439c7686cc0"
+      }
+    },
+    {
+      "package": "pmcli",
+      "version": "0.2.5",
+      "maintainer": "Djunekz <gab288.gab288@passinbox.com>",
+      "description": "Terminal-based project manager CLI",
+      "homepage": "https://github.com/djunekz/pmcli",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/pmcli/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz",
+      "sha256": "3727d34028be004377ccde30260af1b021b960db42ee43964f350cc39d904f79",
+      "recipe_sha256": "d095d52e5976d3834cbb5711f04463389d5e961affe17ed60b84022bb6fb3ab1",
+      "platform_independent": false,
+      "depends": [
+        "rust",
+        "openssl",
+        "zlib"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "dfbcb45d77cfb956fad507c2ce9cf562d4e1c574437c279848f9e4d061d50aec"
+      }
+    },
+    {
+      "package": "pnpm",
+      "version": "12.29.0",
+      "maintainer": "@termux-app-store",
+      "description": "Fast, disk space efficient package manager",
+      "homepage": "https://github.com/pnpm/pnpm",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://registry.npmjs.org/pnpm/-/pnpm-${TERMUX_PKG_VERSION}.tgz",
+      "sha256": "4548a52aa9ffc6cfe0e6c4f9cb3cd21a551743f2e9462bab8eb53de67a89c8d6",
+      "recipe_sha256": "3e37bec78045d37d776d19257a418d109b0265f9d9a007148dbc104ef6d5e4a3",
+      "platform_independent": false,
+      "depends": [
+        "nodejs"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "2857f132828c5c2364d80d0f8b3d62558e082479128a93bbcd95e8079e1303c9",
+        "arm": "041f8daac26c3905488cd0ad2767276ad8333d4e09021fa1c5d8080b5b6618f0",
+        "x86_64": "12b9370ecb096d06d116bce8c8a40bac03a5069cf525f000033e59ded8fc46bc",
+        "i686": "7f6c6be76601906ddc664facdb1532138a893dbc7aa22fa0bec78fc2a04e01f0"
+      }
+    },
+    {
+      "package": "pymaker",
+      "version": "1.0.0",
+      "maintainer": "@termux-app-store",
+      "description": "Simple tool for create python script",
+      "homepage": "https://github.com/droidv1/pymaker",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/archive/releases/download/v${TERMUX_PKG_VERSION}/pymaker-${TERMUX_PKG_VERSION}.tar.gz",
+      "sha256": "2fe03f6839e7b550f888d477628b852d648ea4ed688643122d3c182d495564e4",
+      "recipe_sha256": "ad96bfa39d420a0a584ac5149d8fd41129b97849a29963f725a1d9af6596c2c5",
+      "platform_independent": true,
+      "depends": [
+        "python"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "d0ac78a9b2776bd73024e43cd3ef2db417b60cfa53b5f44ecf706a875b14df68",
+        "arm": "67a6a937dd4117e131e806239a056819fc6c4915d2d2e9b88b216a4391230011",
+        "x86_64": "1e9d851195206b45cad98a1d99a57a651a5cac0224d70a7b54685054f89d6b0b",
+        "i686": "65b589a9579ace519343d4007625592002dbac61b2a3555cb23010892f09811b"
+      }
+    },
+    {
+      "package": "red-hawk",
+      "version": "0.0.0+fa54e23",
+      "maintainer": "@termux-app-store",
+      "description": "All in one tool for Information Gathering, Vulnerability Scanning and Crawling. A must have tool for all penetration testers",
+      "homepage": "https://github.com/Tuhinshubhra/RED_HAWK",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/Tuhinshubhra/RED_HAWK/archive/fa54e23a97bd025b735a53de3445a9c3dfd96d01.tar.gz",
+      "sha256": "ac7bb90ca2951db8bd3c082863bbf62bbccbc1fe91f02c723209d8812b0c074c",
+      "recipe_sha256": "43697e86bd0dece7c6915048cafc078f9b081fd972a9a3e57bd5903d88eef942",
+      "platform_independent": false,
+      "depends": [
+        "php"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "96eb2fdabdbe59deb0f26a61f66b539fefcf6f9cdb243dcfbf7aafcc78e68e97",
+        "arm": "6b0d36253c64529235d903fffbbc9fc2fd3917a744cd438ccc30cc4e4bdbdfcb",
+        "x86_64": "eca84a4144e4b63152d36bf85b3c255daf1d2ab0e3a8e96c62c2cb3a69ed941b",
+        "i686": "59082791816b262766498614582b397037cd4e2c207eeeb2f86463dabb066610"
+      }
+    },
+    {
+      "package": "ssrfmap",
+      "version": "0.0.0+290e07d",
+      "maintainer": "@termux-app-store",
+      "description": "Automatic SSRF fuzzer and exploitation tool",
+      "homepage": "https://github.com/swisskyrepo/SSRFmap",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/swisskyrepo/SSRFmap/archive/290e07d75c52d68e021b6d0b4200c2a41ea20365.tar.gz",
+      "sha256": "f4d01953a07d64b5ad8e96aefb22d984518c2a43f5ecd71efbd034194660bfff",
+      "recipe_sha256": "c1408b0ae5135976034ecb0342e96437fbdc84d06e6563741f52345dd6e5cad9",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "3ab683d05e0f68b1584f8652b296f2c90a8efa4aabe0d40645ea60fa3ed30f84"
+      }
+    },
+    {
+      "package": "sublist3r",
+      "version": "1.1",
+      "maintainer": "@termux-app-store",
+      "description": "Fast subdomains enumeration tool for penetration testers",
+      "homepage": "https://github.com/aboul3la/Sublist3r",
+      "license": "GPL-2.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/aboul3la/Sublist3r/archive/refs/tags/1.1.tar.gz",
+      "sha256": "7bb915954bb0db9a8f0a3be2a38bc77e932174be5e8d02c7d5dd4bc56ec30195",
+      "recipe_sha256": "ce39b52f85631bb1e2d2b7ec7bd2e25abc3ff1a4de01e31f4e0645e1551460f6",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "fc87e50a9811c39d66e89191d935fec8507caaca6d9c83b930eb90b9a5b9eb7f"
+      }
+    },
+    {
+      "package": "tdoc",
+      "version": "2.3.1",
+      "maintainer": "@djunekz",
+      "description": "TDOC - Diagnostic and repair utility for Termux environment",
+      "homepage": "https://github.com/djunekz/tdoc",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/tdoc/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz",
+      "sha256": "dc914ef444d44f7ab4d40d0faafd52b44039df1a9b7a568ea3634e71c92905f3",
+      "recipe_sha256": "db597acb134fc7b9172ba7517e2b30785eb19425949c35ce4c746dcebc300a72",
+      "platform_independent": true,
+      "depends": [
+        "bash",
+        "coreutils",
+        "curl",
+        "git",
+        "gnupg",
+        "termux-tools"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "29364c3e5b11f8b85a75990f893440dbc7776fb6d20afa99913ff83afd18f60b",
+        "arm": "30c7e2eb8951bbb30353e053820ebb829575889791ec98f28771932ce9799eb4",
+        "x86_64": "55b4687f473dac6f0d75a7894152766e6c48f102c8a00367682db10b64295b34",
+        "i686": "71e5a4fa529646ba9a2bbf9b3b93ebfca37a59914f87f3a1e862902294fdd184"
+      }
+    },
+    {
+      "package": "tere",
+      "version": "1.6.0",
+      "maintainer": "@termux-app-store",
+      "description": "Terminal file explorer",
+      "homepage": "https://github.com/mgunyho/tere",
+      "license": "EUPL-1.2",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/mgunyho/tere/archive/refs/tags/v1.6.0.tar.gz",
+      "sha256": "7db94216b94abd42f48105c90e0e777593aaf867472615eb94dc2f77bb6a3cfb",
+      "recipe_sha256": "c0a029a6e8a07a40a9a6af5eb6fc2063a8aefff580bb898a4508fc6235ffcd89",
+      "platform_independent": false,
+      "depends": [
+        "rust"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "bc9f3ac849acdf2034749145e263a2369c1a1069e1928e3a8748615b9a4db8b8"
+      }
+    },
+    {
+      "package": "termstyle",
+      "version": "2.0.0",
+      "maintainer": "@djunekz",
+      "description": "Simple tool for change color, command prompt, and cursor termux",
+      "homepage": "https://github.com/djunekz/termstyle",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/termstyle/releases/download/${TERMUX_PKG_VERSION}/termstyle_${TERMUX_PKG_VERSION}_all.deb",
+      "sha256": "d747df182b4e3a899ae95ac5bef0e834f61783cc9bf12c26d9166ba84957963f",
+      "recipe_sha256": "512461d6d9ed372450211f5cc3fe16bad172dc1fbdb1cacd686359812cbbf841",
+      "platform_independent": false,
+      "depends": [
+        "python"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "f6680105a0bd68daa1a7d674e720ddb80608a39763306681c517be15c1c74645"
+      }
+    },
+    {
+      "package": "termux-ai",
+      "version": "0.0.0+0dea995",
+      "maintainer": "@termux-app-store",
+      "description": "Interactive AI tool for Termux with 10+ providers and 50+ image models ✨",
+      "homepage": "https://github.com/Anon4You/Termux-Ai",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/Anon4You/Termux-Ai/archive/0dea9953a863fb0df884a4fefa01b82ae01924a2.tar.gz",
+      "sha256": "f5a4c4f7c6f77377dfd80fd86070070452d6277de1522ec044f8254907c8e64d",
+      "recipe_sha256": "372c1c1c5ec87aa2788c0229f797c5fa84b0f66f11ebb33295739346445afa79",
+      "platform_independent": false,
+      "sha256_by_arch": {
+        "aarch64": "7769b52ccf5c8fc889974c0d470710d3814208afd54644ff4748c513b69ae7fc",
+        "arm": "cfab3c5bcf3068caedc991f7530848850cfc3bd44920a8c2c2e05f4792344c1a",
+        "x86_64": "5fa72e3c7dd7c44fb0791e30892b955079044c91cbdb524b75254f28a83ef0fe",
+        "i686": "d81879103d163e786b906f688f788ba6853354c8b40cc41503fc12a174199b36"
+      }
+    },
+    {
+      "package": "termux-fm",
+      "version": "1.0.0",
+      "maintainer": "@termux-app-store",
+      "description": "TUI file manager root for Termux",
+      "homepage": "https://github.com/enrilinux/termux-fm",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/enrilinux/termux-fm/archive/refs/tags/1.0.0.tar.gz",
+      "sha256": "bd273c29f85cf3361f64714afa370cc361041e16dd088187e0d7cbc67c04b92e",
+      "recipe_sha256": "259076756ab3dd20ed9a980153a4bb4d22742e5aefac73f354ec97760c229c08",
+      "platform_independent": false,
+      "depends": [
+        "ncurses",
+        "libandroid-selinux",
+        "clang",
+        "make"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "e2997cb841d6ac9640ba3de85915a70c781235fea2965175ffa5559d46421373"
+      }
+    },
+    {
+      "package": "termux-sync",
+      "version": "1.3.10",
+      "maintainer": "@termux-app-store",
+      "description": "OpenSource Backup and restore your entire Termux environment across devices.",
+      "homepage": "https://github.com/djunekz/termux-sync",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/termux-sync/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz",
+      "sha256": "fffbf369c75016f736cb097fddfd799ca4269391a41869da9a710dd01fc3f13c",
+      "recipe_sha256": "9331a3101d037aff7539fa20aa68604ae9dbbfaa5bbebec87df6e407c3132716",
+      "platform_independent": false,
+      "depends": [
+        "git",
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "93aa16394b75f74fa40a89990e3bc8494de9ae256654da85806c2610698b9d91",
+        "arm": "1db5ab173c9248f40748068782bcf0fad4288825ca43a38e6099c711f8fe1ecc",
+        "x86_64": "8794c96a5922882c67c395b8fb1c2a5098445049114300ebe60f2651ac579d53",
+        "i686": "3e373c8e9d20078e4d7a243640cc4df4f1fae3c5e48f064cf73591fbbcaf6bc2"
+      }
+    },
+    {
+      "package": "termux-tui",
+      "version": "3.1.1",
+      "maintainer": "@opsonusdh",
+      "description": "A futuristic Jarvis-style terminal dashboard for Termux",
+      "homepage": "https://github.com/opsonusdh/Termux-TUI",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/opsonusdh/Termux-TUI/archive/refs/tags/v${TERMUX_PKG_VERSION}.zip",
+      "sha256": "44c8aa27cc6fe06e062532b302a3cbb3f181eebc2b6bd96c6a3559625043bdd6",
+      "recipe_sha256": "13afebee85373f050a4481ff758beb8d169f5497fa238840949019211e236c57",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip",
+        "python-yt-dlp"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "defb53ac0094ade13203c0e7ff3047ad7fe6cfe9d5cf69e87995bde4fc7c92c4",
+        "arm": "d70f7bfd77c7ac11d1d1fd59d20d561589bd8587bb5faa410d3c324c5bd5ce4b",
+        "x86_64": "baf81aa8907007c57d99a6b7bd5972971e8f3dcb8c9dd1105b33204c45bbd824",
+        "i686": "6454629a7049634cc2bda329d03f953c2af526f64ead7ce59647d635b494956f"
+      }
+    },
+    {
+      "package": "termuxalpine",
+      "version": "0.0.0+6c5d10c",
+      "maintainer": "@termux-app-store",
+      "description": "Use TermuxAlpine.sh calling to install Alpine Linux in Termux on Android. This setup script will attempt to set Alpine Linux up in your Termux environment.",
+      "homepage": "https://github.com/Hax4us/TermuxAlpine",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/Hax4us/TermuxAlpine/archive/6c5d10ca41273fccc2370cb969b94211018ba3e3.tar.gz",
+      "sha256": "6f2473ea2a292f3b85ceeb778f259289bcaa5e1e7dd7947b1b58ccc63310a6e1",
+      "recipe_sha256": "b3a4bd2121220956b9135df512694c78afd0edba99d0f3180d6f026765ac5a8a",
+      "platform_independent": false,
+      "sha256_by_arch": {
+        "aarch64": "70a5c6d162e724a88233126bb057f586a7305bc82ddb451fe38fbb57080daa17",
+        "arm": "02d47ff048f00bb4b0138d5f34b650c1ac3bd9ad5ba8e472c5b9df14fcfd9f5e",
+        "x86_64": "18896a264741c9ceef430815ebde8edd1c9f573e4bea5f79497628e635fc374c",
+        "i686": "21ed89729852a75d6c1e36471ea7f59387ea5937c3fe0900ff1dcdcfb31ae58c"
+      }
+    },
+    {
+      "package": "termuxbackup",
+      "version": "1.0.0",
+      "maintainer": "@termux-app-store",
+      "description": "Termux TUI backup tool",
+      "homepage": "https://github.com/enrilinux/termuxbackup",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/enrilinux/termuxbackup/archive/refs/tags/1.0.0.tar.gz",
+      "sha256": "805508cf783deab6931a06ae71d0c8094be931c03ff035485f8755ed8e654a8d",
+      "recipe_sha256": "34ac7d9a0940c92972410dca39337e708d3531d3ff0b33720df11c0bd89d6a41",
+      "platform_independent": false,
+      "depends": [
+        "ncurses",
+        "coreutils",
+        "findutils",
+        "grep",
+        "sed",
+        "gawk",
+        "tar",
+        "gzip",
+        "pigz"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "f987c828c14d6e34bce2204479274915c03da1f0754938596e8f032ce33a4205"
+      }
+    },
+    {
+      "package": "the-eye",
+      "version": "0.0.0+51cfb45",
+      "maintainer": "@termux-app-store",
+      "description": "Simple security surveillance script for linux distributions.",
+      "homepage": "https://github.com/EgeBalci/The-Eye",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/EgeBalci/The-Eye/archive/51cfb45eaa031928c6815c4c8dd509ef5930abf8.tar.gz",
+      "sha256": "ce14826a7bc817d96fe0180bc9d952c91259bdfcd0681cd53af6ec03d6fd3b30",
+      "recipe_sha256": "dd41bc294d60b04e317017fedcee941d95b32bbe3f5ed7f306550ff89780be4d",
+      "platform_independent": false,
+      "depends": [
+        "golang"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "941085c6cd26c386b0b18e7880b6705306bfd6cbf97d9bd97bd10968b4b9f879"
+      }
+    },
+    {
+      "package": "ttyper",
+      "version": "1.6.0",
+      "maintainer": "@termux-app-store",
+      "description": "Terminal-based typing test.",
+      "homepage": "https://github.com/max-niederman/ttyper",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/max-niederman/ttyper/archive/refs/tags/v1.6.0.tar.gz",
+      "sha256": "f7e4ff2f803483b17f35aa0c02977326a0546a95f5b465b4dd34ff17e45b4021",
+      "recipe_sha256": "713df70c9ddd1d058c645e0c5442b98f63f25cea9682e883c6b176e83b234747",
+      "platform_independent": false,
+      "depends": [
+        "rust"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "859bf301180da25ce32463fa3dee6c936bb803f9f15b4c65e83e11676953e5db"
+      }
+    },
+    {
+      "package": "tui-info",
+      "version": "1.0.0",
+      "maintainer": "@enrilinux",
+      "description": "A TUI system information tool for Android/Termux",
+      "homepage": "https://github.com/enrilinux/tui-info",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/enrilinux/tui-info/archive/refs/tags/1.0.0.tar.gz",
+      "sha256": "093866eb613a800427995ba02cb8637a9df3f2a5aff256236f38a8664e0c2a1d",
+      "recipe_sha256": "c604a031d642671b3ce5d4369424ab0a7abb55780c049b0321c39d119472be09",
+      "platform_independent": false,
+      "depends": [
+        "ncurses",
+        "clang",
+        "make"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "2f3106b69059064c0f2ffd1de71f7754015caf4c72fe145a3695f677d19465e4"
+      }
+    },
+    {
+      "package": "tui-notes",
+      "version": "1.0.0",
+      "maintainer": "@enrilinux",
+      "description": "TUI note manager for Termux",
+      "homepage": "https://github.com/enrilinux/tui-notes",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/enrilinux/tui-notes/archive/refs/tags/1.0.0.tar.gz",
+      "sha256": "4591bc692ab043aba3f458e050e1aed8a569ca50f82f61e7660cd43254413108",
+      "recipe_sha256": "506fd20b001ca4648ae687e82cdf06046e5cae234fc00a18229504ed426fc9e4",
+      "platform_independent": false,
+      "depends": [
+        "ncurses",
+        "nano",
+        "clang",
+        "make"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "df6596379f543fde0bea7e6e1f8c02a5fec60c0af4f27a7e47af1a5946c4e0fe"
+      }
+    },
+    {
+      "package": "tuifimanager",
+      "version": "5.2.6",
+      "maintainer": "@termux-app-store",
+      "description": "A terminal-based TUI file manager",
+      "homepage": "https://github.com/GiorgosXou/TUIFIManager",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://api.github.com/repos/GiorgosXou/TUIFIManager/tarball/v.${TERMUX_PKG_VERSION}",
+      "sha256": "4f323aefd84e35177411445c32ed2d48140b0fd1fec688bbcdee0992841e0f00",
+      "recipe_sha256": "25f86d573d77a70060f0a4273c677cb14ff5e6b28528b65fcbb400a63b2d5379",
+      "platform_independent": false,
+      "depends": [
+        "python"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "7ed6bbaf15cd5527bb8b1967e005a95ea9ca153a4d6b96f04843d5d026763e28",
+        "arm": "7f8e56c1dd2eb23f9b79ba3bf12053359e63523ea305e149369a2258b3ae28b0",
+        "x86_64": "fb246f93e69ed09542d448b8a1f04e43b21869111204601aa863f594954cede0",
+        "i686": "fabd021605de2603dd4a2eed479ca5fb08c8a66a18e73556f1ae44692e722ad8"
+      }
+    },
+    {
+      "package": "tx",
+      "version": "1.0.0",
+      "maintainer": "@termux-app-store",
+      "description": "Advance Terminal Editor Ultimate",
+      "homepage": "https://github.com/djunekz/termux-app-store",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/archive/releases/download/v${TERMUX_PKG_VERSION}/tx",
+      "sha256": "b1afdfb86640188aaa555c9f4b0c5a1cb4194b07c8d8d06e23ba5ca64670f418",
+      "recipe_sha256": "2d6039f86c9e8a5698f4d0cb23a6fcd79eaabebc3fa43c934be559d9c4fa3757",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "ncurses"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "dd5388625ec9fc32c1401c04e18a98c4906be09bdad6f2b7ec94149c3ddd1d37"
+      }
+    },
+    {
+      "package": "unmineable",
+      "version": "0.1.5",
+      "maintainer": "@termux-app-store",
+      "description": "Mining multiple coins cryptocurrency with simple setup and pool unmineable",
+      "homepage": "https://github.com/djunekz/unmineable",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/unmineable/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz",
+      "sha256": "b82b0be329003a53667fde8c22e1385963caf97446a03e07c06089883d35cb36",
+      "recipe_sha256": "23e6bbe65d00fef4b299026be5d8c78f6cd992506dd1bd809f61d410779cbec4",
+      "platform_independent": false,
+      "depends": [
+        "cmake",
+        "make",
+        "clang",
+        "libuv",
+        "openssl",
+        "build-essential"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "757439621b31fb09239c98f9ef7b7420be39fd10f86b821bf359acfc23e3919c",
+        "arm": "3be8f7ae49d7c6ba4df3bfaaf1809976384f92abab038c62de6ab8bda2d5e1f1",
+        "x86_64": "a46ca77256cb7bc5d976acb5fdae173599236387f7f2ac02ecf718e4f08c8214",
+        "i686": "9343be80c6d5dc7c25fad67e740edba75006e0974f146dac0ef190833cf28f40"
+      }
+    },
+    {
+      "package": "userfinder",
+      "version": "0.0.0+a08a9a6",
+      "maintainer": "@termux-app-store",
+      "description": "OSINT tool for finding profiles by username",
+      "homepage": "https://github.com/mishakorzik/UserFinder",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/mishakorzik/UserFinder/archive/a08a9a682b743fae9c84c9794d88b5b0e98946a7.tar.gz",
+      "sha256": "da66d1d975f7325a4ef96ba8fb0641d788d8434e4e0de748423e769dd6bdb1a6",
+      "recipe_sha256": "c024361527980902ce0ab68b26e4e3b4405e462d644e89e7fe2185142018279a",
+      "platform_independent": false,
+      "depends": [
+        "curl",
+        "jq"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "4e0f088b53cdf32a04e2f9f797275b9a73c82c21815a4fd9e9d83c8d979da670",
+        "arm": "57820b4db2741e51470f69d88aedb18890495ade2b34ec38fa1968149ed80ccc",
+        "x86_64": "cc5a719deca9860d4129067e0998b9069ef48df9e8b1ec10b99ab9e9d46b1c59",
+        "i686": "3d50598212e87383c21adec3b2208eb9cc74036c01fd9937d14091aa306d98e7"
+      }
+    },
+    {
+      "package": "uv",
+      "version": "0.13.14",
+      "maintainer": "@termux-app-store",
+      "description": "An extremely fast Python package and project manager, written in Rust.",
+      "homepage": "https://github.com/astral-sh/uv",
+      "license": "Apache-2.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/astral-sh/uv/releases/download/${TERMUX_PKG_VERSION}/uv-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "1ab3f15aa9ab8bb856dc183edd2348e4e0f6ec26733d89e3ebd1de4f4611c66f",
+      "recipe_sha256": "09fea946d03e1831ce602366209105b661d7c9d7184d1293ed381739d44d8b22",
+      "platform_independent": false,
+      "sha256_by_arch": {
+        "aarch64": "f5384a89cfbc80383f33414d4efe7991cac98c3d41a97bcc8f98cc25db54ca26"
+      }
+    },
+    {
+      "package": "viu",
+      "version": "1.6.1",
+      "maintainer": "@termux-app-store",
+      "description": "Terminal image viewer with native support for iTerm and Kitty",
+      "homepage": "https://github.com/atanunq/viu",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/atanunq/viu/archive/refs/tags/v1.6.1.tar.gz",
+      "sha256": "639c1fe14aee5e34b635de041ac77177e2959cf26072d8ef69c444b15c8273bd",
+      "recipe_sha256": "7f58e75b7d3a627e01e3c41c04633c9f82163e56433768600b270d8f342233a7",
+      "platform_independent": false,
+      "depends": [
+        "rust"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "41bfc70fc61137b9f0857da1fa1e43b0159684517fbc926e9f9d0ca1e116162f"
+      }
+    },
+    {
+      "package": "webshake",
+      "version": "1.0.2",
+      "maintainer": "Djunekz",
+      "description": "Scan vulnerabilities and analyze websites",
+      "homepage": "https://github.com/djunekz/webshake",
+      "license": "Custom",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/webshake/releases/download/v${TERMUX_PKG_VERSION}/webshake-${TERMUX_PKG_VERSION}.tar.gz",
+      "sha256": "4312838c7d201f1540923dfbeeeb21d8af4ae9896a2ce18357208805a859cbe8",
+      "recipe_sha256": "1ca1179147b36711f7e0740cfa142b1f0238946d0c605e7bfc49074776a7dd6d",
+      "platform_independent": false,
+      "sha256_by_arch": {
+        "aarch64": "56d78c066a62e642d17c3bd301ba2d4c963fb9c751afbb05a6fedbd3ba08198c",
+        "arm": "9fe3d4698459789165d06522f552200f0608de375cbc49268fcc66a530343405",
+        "x86_64": "b5de294b7917747148dd94cf141b764dc27546880f6cebbc5333a73506373c56",
+        "i686": "ba58c80e1d37795a31818ccc0f6d53a2bcf11b37a7e14ff7d3575453d656d7d9"
+      }
+    },
+    {
+      "package": "xeuledoc",
+      "version": "0.0.0+8a500d1",
+      "maintainer": "@termux-app-store",
+      "description": "Fetch information about a public Google document.",
+      "homepage": "https://malfrats.industries/",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/Malfrats/xeuledoc/archive/8a500d1cd385d79b33a0defc7cfa8d10832b364b.tar.gz",
+      "sha256": "a35c3d5b6b29eb588491d9abeae9f15d3a7248ef22df119eb5a46e0cfb131a24",
+      "recipe_sha256": "0f6ab6b30fa07f6ac4b476cb359afb5c489dc3c23cb084386b7eaa5919b829aa",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "eab95e884ee6176150d508683bd2f3659660312e92f5ab752c7ab86958b9d1b1",
+        "arm": "7b6df19d35f40824400464400935f27d184ebb4749f7db689d06000fc114b41e",
+        "x86_64": "865c1280768176885a1ba599ed45475595e9e3cbe856d4da56fdf8081f6c6701",
+        "i686": "459f879c165a05044c2262acde8c8681217842529491a818fbcccb422af23e7b"
+      }
+    },
+    {
+      "package": "xsstrike",
+      "version": "3.1.6",
+      "maintainer": "@termux-app-store",
+      "description": "Most advanced XSS scanner.",
+      "homepage": "https://github.com/s0md3v/XSStrike",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/s0md3v/XSStrike/archive/refs/tags/3.1.6.tar.gz",
+      "sha256": "d8c6c2f4dbcee5836d552cc193cad4b6dfa6c9a9471680d5d2f2b3d278b021f2",
+      "recipe_sha256": "465fbff8fdcc719d34770912d79b04536c4df40fa912c7f20c1e38cf36301cf5",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "99669a5c4c91b8cd73bd09802ec5a6810262bc3fa8650b1114257015be5dfcdc"
+      }
+    },
+    {
+      "package": "ytfzf",
+      "version": "2.6.2",
+      "maintainer": "@termux-app-store",
+      "description": "A posix script to find and watch youtube videos from the terminal. (Without API)",
+      "homepage": "https://github.com/pystardust/ytfzf",
+      "license": "GPL-3.0",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/pystardust/ytfzf/archive/refs/tags/v2.6.2.tar.gz",
+      "sha256": "73280e4ef4f490400a42bf582b713803c523587b0b30269859eaa6f2693ec9b1",
+      "recipe_sha256": "d58b0febf20e85b79b967f2da47bafd7cf1886f81b02d2be393ebc9cbab49755",
+      "platform_independent": false,
+      "depends": [
+        "imlib2",
+        "jack",
+        "jack2",
+        "libcaca",
+        "libid3tag",
+        "libsixel",
+        "libuchardet",
+        "luajit",
+        "mpv",
+        "openal-soft"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "49deae608696adc8d7895e37265a3bdde7a30a3d38c18031220295b8b1779c6e",
+        "arm": "a4e5455da65b8ba5ed19035c523dd70c9e5b9ae04101ae4cc2f9e6a55ad923f8",
+        "x86_64": "9914f6a43ade2e70e5e4f21de1b004ecbdc5ad2966c5b0ecb50f0f4e81229485",
+        "i686": "2ead0a4545cdaa0a3b544bb4e5226108b06f228cb7b835804a43ff8410ead775"
+      }
+    },
+    {
+      "package": "zora",
+      "version": "2.2.0",
+      "maintainer": "@termux-app-store",
+      "description": "A modular OSINT and network-reconnaissance toolkit",
+      "homepage": "https://github.com/djunekz/zora",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/zora/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz",
+      "sha256": "ed8a2589051cd38e14f54108bd268770a5e69d25e26a09efc916d2d36eaa571c",
+      "recipe_sha256": "b2203346efc79e1b8a178d7d825c8fabf62c66689b48bcac02a0af5f156dc8db",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "a4573134de0bb30fca6efbcffd2e3043c0bad40b52937403967316ba89807adb",
+        "arm": "4c37e5289425041fc417ce8891071a9902e6f60efb75a21fc98d4336baef9651",
+        "x86_64": "8527d1592f2aeae30acb103349241615358300eb325d4937e830b386fe083db5",
+        "i686": "46c02ce4974d5e931638bf8ba7fe8beaf4917a1fc0891cb0212b1f56275aec40"
+      }
+    },
+    {
+      "package": "zorabuilder",
+      "version": "2.1.1",
+      "maintainer": "@termux-app-store",
+      "description": "Bundle a Python script and its dependencies into a single ELF binary for Termux/Android. Embedded loader, zlib-compressed payload, optional UPX and isolated mode.",
+      "homepage": "https://djunekz.github.io",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/zorabuilder/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz",
+      "sha256": "8ee01b487cf9d7cb1c763e8c671773254456ae437649d871bf96f2878f852121",
+      "recipe_sha256": "4c42f7a72eacd8c1e0899b4c675067b34f0f79b371e11aa2e98d904e74ee2ff6",
+      "platform_independent": false,
+      "depends": [
+        "python",
+        "python-pip"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "0322e9626298a3572befe1a2e5f363e3c4b5eb95c4360be5eed3919bf1430d9b",
+        "arm": "bb4cc4883d16d06e7d301c08434e894c589e79d08218da5429f16486822499fd",
+        "x86_64": "68d1c395e6ad9b9b31d30ab9677ac908128f31618dae82ec5e2715ab3eacf080",
+        "i686": "7cc012ca5f55decdbbd5bb33fe096c28e3567ccfbc20b06f509b0fee079c9861"
+      }
+    },
+    {
+      "package": "zoracrypter",
+      "version": "1.0.0",
+      "maintainer": "@termux-app-store",
+      "description": "Encrypter Stealth Binary Builder",
+      "homepage": "https://github.com/djunekz/termux-app-store",
+      "license": "MIT",
+      "download_size": "Unknown",
+      "installed_size": "Unknown",
+      "source": "https://github.com/djunekz/termux-app-store",
+      "srcurl": "https://github.com/djunekz/archive/releases/download/v${TERMUX_PKG_VERSION}/zoracrypter",
+      "sha256": "b0ef430b15d793100ba926c3c3082b606b7391e00cfaea0da28ccbce3446b55d",
+      "recipe_sha256": "2128d45968f7962f5da4c360b15f46d56044ed0c87c42e3c41a78525c3d638be",
+      "platform_independent": false,
+      "depends": [
+        "clang",
+        "python"
+      ],
+      "sha256_by_arch": {
+        "aarch64": "62c4add854ac3422093afe38f0bceca6c9c57042fe2f2c9e6e9744913b5e45a9"
+      }
+    }
+  ]
+}
