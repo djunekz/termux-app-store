@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "repository": "https://github.com/djunekz/termux-app-store",
-  "generated_at": "2026-12-10T13:38:08.802323+00:00",
+  "generated_at": "2026-12-11T05:42:19.869717+00:00",
   "total": 87,
   "packages": [
     {
@@ -1019,7 +1019,7 @@
     },
     {
       "package": "pnpm",
-      "version": "12.28.0",
+      "version": "12.29.0",
       "maintainer": "@termux-app-store",
       "description": "Fast, disk space efficient package manager",
       "homepage": "https://github.com/pnpm/pnpm",
@@ -1028,8 +1028,8 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://registry.npmjs.org/pnpm/-/pnpm-${TERMUX_PKG_VERSION}.tgz",
-      "sha256": "2824a6f869598d8b1eb81bf41d99718bd12d8e4497970262832c502bfbc7b5f6",
-      "recipe_sha256": "11bc7902dfce74cefacff54898e6d7d1386c6af6e0b6f95929cb28469e60c4c2",
+      "sha256": "4548a52aa9ffc6cfe0e6c4f9cb3cd21a551743f2e9462bab8eb53de67a89c8d6",
+      "recipe_sha256": "3e37bec78045d37d776d19257a418d109b0265f9d9a007148dbc104ef6d5e4a3",
       "platform_independent": false,
       "depends": [
         "nodejs"
@@ -1443,7 +1443,7 @@
     },
     {
       "package": "uv",
-      "version": "0.13.13",
+      "version": "0.13.14",
       "maintainer": "@termux-app-store",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "homepage": "https://github.com/astral-sh/uv",
@@ -1452,8 +1452,8 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://github.com/astral-sh/uv/releases/download/${TERMUX_PKG_VERSION}/uv-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "f6eab0649a3544e687ef5ecacac27130054fbbb53251f9bc97302bd10cd95fbe",
-      "recipe_sha256": "32801723233344671ca6158173cbe38379214f77bbe3b628b532101840b3f92a",
+      "sha256": "1ab3f15aa9ab8bb856dc183edd2348e4e0f6ec26733d89e3ebd1de4f4611c66f",
+      "recipe_sha256": "09fea946d03e1831ce602366209105b661d7c9d7184d1293ed381739d44d8b22",
       "platform_independent": false
     },
     {
