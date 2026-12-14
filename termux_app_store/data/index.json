@@ -207,7 +207,7 @@
     },
     {
       "package": "broot",
-      "version": "1.62.0",
+      "version": "1.63.0",
       "maintainer": "@termux-app-store",
       "description": "A new way to see and navigate directory trees : https://dystroy.org/broot",
       "homepage": "https://github.com/Canop/broot",
@@ -215,9 +215,9 @@
       "download_size": "Unknown",
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
-      "srcurl": "https://github.com/Canop/broot/archive/refs/tags/v1.62.0.tar.gz",
-      "sha256": "7c3445a6eef45fe67fe2e1f4e0e1f9dca796237d6303615e31b07798cc1716ba",
-      "recipe_sha256": "ffd238fb51cf179204336b19651787fcb2876a92802fe4c1ef84df3e62904836",
+      "srcurl": "https://github.com/Canop/broot/archive/refs/tags/v1.63.0.tar.gz",
+      "sha256": "e3543b9946ec281a30168ff8e5781775b9d5a7be38741ea56bd5edf2a7f2480a",
+      "recipe_sha256": "3b22a4e0b104455a68622d3d6c054bcf6696ac6e5a053b70d253d9e6f951af1d",
       "platform_independent": false,
       "depends": [
         "rust"
@@ -1443,7 +1443,7 @@
     },
     {
       "package": "uv",
-      "version": "0.13.14",
+      "version": "0.13.15",
       "maintainer": "@termux-app-store",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "homepage": "https://github.com/astral-sh/uv",
@@ -1452,8 +1452,8 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://github.com/astral-sh/uv/releases/download/${TERMUX_PKG_VERSION}/uv-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "1ab3f15aa9ab8bb856dc183edd2348e4e0f6ec26733d89e3ebd1de4f4611c66f",
-      "recipe_sha256": "09fea946d03e1831ce602366209105b661d7c9d7184d1293ed381739d44d8b22",
+      "sha256": "eab6756903bfbaf27015064efa62cf673666824af90cae099f5ba309005fd133",
+      "recipe_sha256": "827218a1cca610ae6e9606819a7da0e2b8d99bdc9b6320c561e7b9cd0a59a0d8",
       "platform_independent": false
     },
     {
