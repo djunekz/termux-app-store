@@ -76,11 +76,12 @@ and this project adheres to semantic versioning.
 - Package `zorabuilder` v2.0.0 → v2.1.0
 - Package `pnpm` v12.21.0 → v12.29.0
 - Package `brutespray` v2.7.6 → v2.7.10
-- Package `uv` v0.13.9 → v0.13.14
+- Package `uv` v0.13.9 → v0.13.15
 - Package `ani-cli` v5.1 → v5.2
 - Package `dust` v1.2.7 → v1.2.8
 - Package `dnsrecon` v1.6.3 → v1.7.0
 - Package `termux-tui` v2.9.5 → v3.1.1
+- Package `broot` v1.62.0 → v1.63.0
 
 ---
 
