@@ -89,7 +89,7 @@ def test_build_package_keeps_symlinks_and_node_dependencies():
 
 def test_build_package_restarts_with_original_arguments():
     script = (ROOT / "build-package.sh").read_text(encoding="utf-8")
-    assert 'exec "$0" "${_ORIG_ARGS[@]}"' in script
+    assert 'exec bash "$0" "${_ORIG_ARGS[@]}"' in script
     assert 'exec "$0" "$@"' not in script
 
 

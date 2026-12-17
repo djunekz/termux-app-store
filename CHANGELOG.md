@@ -44,6 +44,8 @@ and this project adheres to semantic versioning.
 - Package `userfinder` v0.0.0+a08a9a6 → Updated metadata
 
 ### Fixed
+- `build-package.sh` - after a Rust mismatch was cleaned up, the build restarted itself with `exec "$0" ...`; when the script was invoked as `bash build-package.sh <package>` (as the CI workflow does), `$0` held only the file name with no path, so `exec` looked it up on `PATH` and failed with `build-package.sh: not found`, aborting the build with exit code 127 instead of restarting it; the restart now runs through `bash` explicitly (`exec bash "$0" ...`), which works regardless of how the script was invoked
+- `termux_app_store/data/build-package.sh` - synced with `build-package.sh`
 - `.github/workflows/codeql.yml` - every Dependabot bump of `github/codeql-action` failed both CodeQL jobs (`Analyze (python)` and `Analyze (actions)`) with "Loaded a configuration file for version '4.39.5', but running version '4.39.4'" because Dependabot opened one PR per action path, so `init` moved to 4.39.5 while `analyze` stayed on 4.39.4; both steps now pin the same commit (4.39.5)
 - `.github/dependabot.yml` - new `codeql-action` group for `github/codeql-action` and `github/codeql-action/*`, so `init` and `analyze` are always bumped together in one PR and the versions can no longer drift apart
 - `.github/renovate.json` - new `codeql-action` group rule with the same purpose for Renovate
