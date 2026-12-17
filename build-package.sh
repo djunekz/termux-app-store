@@ -883,7 +883,7 @@ _check_rust_env() {
     printf "  ${BCYAN}[>>]${R}  ${BOLD}Restarting build...${R}\n"
     echo ""
     export TAS_RUST_CHECKED=1
-    exec "$0" "${_ORIG_ARGS[@]}"
+    exec bash "$0" "${_ORIG_ARGS[@]}"
   else
     _ok "Rust environment OK  (rustc $rustc_ver)"
   fi
