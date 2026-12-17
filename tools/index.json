@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "repository": "https://github.com/djunekz/termux-app-store",
-  "generated_at": "2026-12-17T05:03:49.663180+00:00",
+  "generated_at": "2026-12-17T05:30:25.400175+00:00",
   "total": 87,
   "packages": [
     {
@@ -1443,7 +1443,7 @@
     },
     {
       "package": "uv",
-      "version": "0.13.16",
+      "version": "0.13.17",
       "maintainer": "@termux-app-store",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "homepage": "https://github.com/astral-sh/uv",
@@ -1452,8 +1452,8 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://github.com/astral-sh/uv/releases/download/${TERMUX_PKG_VERSION}/uv-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "c77507dc9736990c165d85d770dd71429145adbca18e26e08a0576d095521511",
-      "recipe_sha256": "6b99e986ee59d82c4329bac75f20a06b8ea07311a8ab9493e807551d4ea17d17",
+      "sha256": "3dbbf7b37a9d0af4522ac710a56b76217ee99679f4aded4b1ceb6f72ee37d825",
+      "recipe_sha256": "0e3750c289ba4f6916fcb7e94c938c33b532911ba13f0a0ebbea472ff6368d50",
       "platform_independent": false
     },
     {
