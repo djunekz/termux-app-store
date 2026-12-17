@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "repository": "https://github.com/djunekz/termux-app-store",
-  "generated_at": "2026-12-16T11:20:34.160809+00:00",
+  "generated_at": "2026-12-16T20:57:50.782248+00:00",
   "total": 87,
   "packages": [
     {
@@ -1443,7 +1443,7 @@
     },
     {
       "package": "uv",
-      "version": "0.13.15",
+      "version": "0.13.16",
       "maintainer": "@termux-app-store",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "homepage": "https://github.com/astral-sh/uv",
@@ -1452,13 +1452,13 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://github.com/astral-sh/uv/releases/download/${TERMUX_PKG_VERSION}/uv-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "eab6756903bfbaf27015064efa62cf673666824af90cae099f5ba309005fd133",
-      "recipe_sha256": "827218a1cca610ae6e9606819a7da0e2b8d99bdc9b6320c561e7b9cd0a59a0d8",
+      "sha256": "c77507dc9736990c165d85d770dd71429145adbca18e26e08a0576d095521511",
+      "recipe_sha256": "6b99e986ee59d82c4329bac75f20a06b8ea07311a8ab9493e807551d4ea17d17",
       "platform_independent": false
     },
     {
       "package": "viu",
-      "version": "1.6.1",
+      "version": "1.7.0",
       "maintainer": "@termux-app-store",
       "description": "Terminal image viewer with native support for iTerm and Kitty",
       "homepage": "https://github.com/atanunq/viu",
@@ -1466,9 +1466,9 @@
       "download_size": "Unknown",
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
-      "srcurl": "https://github.com/atanunq/viu/archive/refs/tags/v1.6.1.tar.gz",
-      "sha256": "639c1fe14aee5e34b635de041ac77177e2959cf26072d8ef69c444b15c8273bd",
-      "recipe_sha256": "7f58e75b7d3a627e01e3c41c04633c9f82163e56433768600b270d8f342233a7",
+      "srcurl": "https://github.com/atanunq/viu/archive/refs/tags/v1.7.0.tar.gz",
+      "sha256": "a03981b0a6ff8cff88e45d59086380e7cbfd88c5c323d14788a9ae159f1fe552",
+      "recipe_sha256": "236d18afaf6aa7492674a0ea1ed28773b375eb1ecc7f0eb66aaad5dd69d71f84",
       "platform_independent": false,
       "depends": [
         "rust"
