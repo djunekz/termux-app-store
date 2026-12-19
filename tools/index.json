@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "repository": "https://github.com/djunekz/termux-app-store",
-  "generated_at": "2026-12-19T04:24:46.564599+00:00",
+  "generated_at": "2026-12-19T04:48:12.936210+00:00",
   "total": 87,
   "packages": [
     {
@@ -855,7 +855,7 @@
     },
     {
       "package": "leaf",
-      "version": "1.29.3",
+      "version": "1.29.4",
       "maintainer": "@termux-app-store",
       "description": "Terminal Markdown previewer — GUI-like experience.",
       "homepage": "https://leaf.rivolink.mg",
@@ -864,8 +864,8 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://github.com/RivoLink/leaf/archive/refs/tags/${TERMUX_PKG_VERSION}.tar.gz",
-      "sha256": "6d7343042c072f0065d4357666aa3530a3fce03d79cea7378fe20e816e2b5240",
-      "recipe_sha256": "46e12ae5bae157ed08bcd0ab6a3f85da1455eee7681e4cac8a4974edec461e23",
+      "sha256": "b212851d2c1e7528bf7d4ea03ddf8e16dea1530e485e35512dcf66ab35bf8c8f",
+      "recipe_sha256": "8c200445513ef8c426ff89e9767b84fe7b844a38a8625a24726e7196077b2cd0",
       "platform_independent": false,
       "depends": [
         "rust",
@@ -1019,7 +1019,7 @@
     },
     {
       "package": "pnpm",
-      "version": "12.29.0",
+      "version": "12.30.1",
       "maintainer": "@termux-app-store",
       "description": "Fast, disk space efficient package manager",
       "homepage": "https://github.com/pnpm/pnpm",
@@ -1028,8 +1028,8 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://registry.npmjs.org/pnpm/-/pnpm-${TERMUX_PKG_VERSION}.tgz",
-      "sha256": "4548a52aa9ffc6cfe0e6c4f9cb3cd21a551743f2e9462bab8eb53de67a89c8d6",
-      "recipe_sha256": "3e37bec78045d37d776d19257a418d109b0265f9d9a007148dbc104ef6d5e4a3",
+      "sha256": "a9b3e7fecaed8b0948da2739d81946ad9b01576b615970eef267e3e7f6432104",
+      "recipe_sha256": "efbde1b517f658b3541a44d92225b446831281e23484b2505a4c3a442d486bc6",
       "platform_independent": false,
       "depends": [
         "nodejs"
@@ -1443,7 +1443,7 @@
     },
     {
       "package": "uv",
-      "version": "0.13.17",
+      "version": "0.14.0",
       "maintainer": "@termux-app-store",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "homepage": "https://github.com/astral-sh/uv",
@@ -1452,13 +1452,13 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://github.com/astral-sh/uv/releases/download/${TERMUX_PKG_VERSION}/uv-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "3dbbf7b37a9d0af4522ac710a56b76217ee99679f4aded4b1ceb6f72ee37d825",
-      "recipe_sha256": "0e3750c289ba4f6916fcb7e94c938c33b532911ba13f0a0ebbea472ff6368d50",
+      "sha256": "b2e6fd5c9810c7a510850c23d53b673c46c38cbdf88c20c20a4e2f2fcc6c699c",
+      "recipe_sha256": "cbcd2865d3ac2ad45125d689549c13f0248f78dc8778269f3782e2be82abf347",
       "platform_independent": false
     },
     {
       "package": "viu",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "maintainer": "@termux-app-store",
       "description": "Terminal image viewer with native support for iTerm and Kitty",
       "homepage": "https://github.com/atanunq/viu",
@@ -1466,9 +1466,9 @@
       "download_size": "Unknown",
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
-      "srcurl": "https://github.com/atanunq/viu/archive/refs/tags/v1.7.0.tar.gz",
-      "sha256": "a03981b0a6ff8cff88e45d59086380e7cbfd88c5c323d14788a9ae159f1fe552",
-      "recipe_sha256": "236d18afaf6aa7492674a0ea1ed28773b375eb1ecc7f0eb66aaad5dd69d71f84",
+      "srcurl": "https://github.com/atanunq/viu/archive/refs/tags/v1.8.0.tar.gz",
+      "sha256": "4edb8a699533eee0bb2f17ee96d276c43d144ec5b5a3a16c726acaa31d828886",
+      "recipe_sha256": "3a2d431fbf975fc8e319f9261cbdcb35d2ca74fa4ef651920349bbca4d7da982",
       "platform_independent": false,
       "depends": [
         "rust"
