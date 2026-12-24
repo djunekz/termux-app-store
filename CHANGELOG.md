@@ -86,6 +86,7 @@ and this project adheres to semantic versioning.
 - Package `broot` v1.62.0 → v1.63.0
 - Package `viu` v1.6.1 → v1.8.0
 - Package `leaf` v1.29.3 → v1.29.4
+- Package `commix` v4.1 → v4.2
 
 ---
 
