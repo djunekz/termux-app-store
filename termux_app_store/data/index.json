@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "repository": "https://github.com/djunekz/termux-app-store",
-  "generated_at": "2026-12-21T04:38:56.424744+00:00",
+  "generated_at": "2026-12-24T04:41:09.537144+00:00",
   "total": 87,
   "packages": [
     {
@@ -281,7 +281,7 @@
     },
     {
       "package": "commix",
-      "version": "4.1",
+      "version": "4.2",
       "maintainer": "@termux-app-store",
       "description": "Automated All-in-One OS Command Injection Exploitation Tool",
       "homepage": "https://commixproject.com",
@@ -289,9 +289,9 @@
       "download_size": "Unknown",
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
-      "srcurl": "https://github.com/commixproject/commix/archive/refs/tags/v4.1.tar.gz",
-      "sha256": "d71e6a98231c2eb434eb9cc1b835523ad5618578309e2f835c40d767f2af79de",
-      "recipe_sha256": "1e755df02af5489b3091106cd71effd6d7cf12095e82d10d72a4b7308682176b",
+      "srcurl": "https://github.com/commixproject/commix/archive/refs/tags/v4.2.tar.gz",
+      "sha256": "fd843643869ef2907be1afffbd9957b334c9ef3b0db7ef69912ae873af88853b",
+      "recipe_sha256": "453230b0a82a38ec3426f5c74f9c390866a8bc1489b45fb1da4565cc9f849807",
       "platform_independent": false,
       "depends": [
         "python",
