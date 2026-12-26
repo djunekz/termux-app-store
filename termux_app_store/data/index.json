@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "repository": "https://github.com/djunekz/termux-app-store",
-  "generated_at": "2026-12-26T05:02:51.007922+00:00",
+  "generated_at": "2026-12-26T05:30:50.817300+00:00",
   "total": 87,
   "packages": [
     {
@@ -1019,7 +1019,7 @@
     },
     {
       "package": "pnpm",
-      "version": "12.30.1",
+      "version": "12.31.0",
       "maintainer": "@termux-app-store",
       "description": "Fast, disk space efficient package manager",
       "homepage": "https://github.com/pnpm/pnpm",
@@ -1028,8 +1028,8 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://registry.npmjs.org/pnpm/-/pnpm-${TERMUX_PKG_VERSION}.tgz",
-      "sha256": "a9b3e7fecaed8b0948da2739d81946ad9b01576b615970eef267e3e7f6432104",
-      "recipe_sha256": "efbde1b517f658b3541a44d92225b446831281e23484b2505a4c3a442d486bc6",
+      "sha256": "0045ff5d89d8c9f0318cf50bf96618817ec78f4a6c1213f5570a714c347f8488",
+      "recipe_sha256": "fa1f07d84dbaa57460adfe40ddd03d2447a0dd11e8adfdfd5735e8f5756720e1",
       "platform_independent": false,
       "depends": [
         "nodejs"
@@ -1206,7 +1206,7 @@
     },
     {
       "package": "termux-sync",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "maintainer": "@termux-app-store",
       "description": "OpenSource Backup and restore your entire Termux environment across devices.",
       "homepage": "https://github.com/djunekz/termux-sync",
@@ -1215,8 +1215,8 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://github.com/djunekz/termux-sync/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz",
-      "sha256": "639f702843614057e741e84b269fbce62c15f5cc55e356c0c0f86e17e26f404a",
-      "recipe_sha256": "758469c49521c334163c0410da2fd16a832d1b8fc7b426aa759a8870c435ae5c",
+      "sha256": "1136941eb8857706dc9c35e05a2936402e8712e993b73b643034821080cff47a",
+      "recipe_sha256": "c3230f7038db3b919c9b3919db9b376d656625e8bcf37f5f7b7466a4b25f1294",
       "platform_independent": false,
       "depends": [
         "git",

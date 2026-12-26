@@ -73,10 +73,10 @@ and this project adheres to semantic versioning.
 - `pkg-scaffold.py` - GitHub URLs with a trailing slash or `.git` are accepted and normalised for the generated `SRCURL`, release tags such as `release-2.0` give a valid version, an invalid homepage falls back to the repository URL, duplicated dependencies are removed, at most 25 extensionless files are checked for a shebang, narrow terminals no longer crash the layout, and `--help` prints usage
 
 ### Update
-- Package `termux-sync` v1.3.6 → v1.4.0
+- Package `termux-sync` v1.3.6 → v1.4.1
 - Package `tdoc` v2.3.0 → v2.3.1
 - Package `zorabuilder` v2.0.0 → v2.1.0
-- Package `pnpm` v12.21.0 → v12.30.1
+- Package `pnpm` v12.21.0 → v12.31.0
 - Package `brutespray` v2.7.6 → v2.7.10
 - Package `uv` v0.13.9 → v0.14.0
 - Package `ani-cli` v5.1 → v5.2
