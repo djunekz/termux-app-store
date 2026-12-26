@@ -2,9 +2,9 @@ TERMUX_PKG_HOMEPAGE=https://github.com/djunekz/termux-sync
 TERMUX_PKG_DESCRIPTION="OpenSource Backup and restore your entire Termux environment across devices."
 TERMUX_PKG_LICENSE="MIT"
 TERMUX_PKG_MAINTAINER="@termux-app-store"
-TERMUX_PKG_VERSION=1.4.0
+TERMUX_PKG_VERSION=1.4.1
 TERMUX_PKG_SRCURL=https://github.com/djunekz/termux-sync/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz
-TERMUX_PKG_SHA256=639f702843614057e741e84b269fbce62c15f5cc55e356c0c0f86e17e26f404a
+TERMUX_PKG_SHA256=1136941eb8857706dc9c35e05a2936402e8712e993b73b643034821080cff47a
 
 TERMUX_PKG_DEPENDS="git, python, python-pip"
 TERMUX_PKG_BUILD_IN_SRC=true
