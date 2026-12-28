@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "repository": "https://github.com/djunekz/termux-app-store",
-  "generated_at": "2026-12-28T05:19:06.438931+00:00",
+  "generated_at": "2026-12-28T05:50:46.336342+00:00",
   "total": 87,
   "packages": [
     {
@@ -360,7 +360,7 @@
     },
     {
       "package": "dalfox",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "maintainer": "@termux-app-store",
       "description": "🌙🦊 Dalfox is a powerful open-source XSS scanner and utility focused on automation.",
       "homepage": "https://dalfox.hahwul.com",
@@ -368,9 +368,9 @@
       "download_size": "Unknown",
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
-      "srcurl": "https://github.com/hahwul/dalfox/archive/refs/tags/v3.3.0.tar.gz",
-      "sha256": "9613d8266b7fa7348829590caed0af567ba7cd0137075add913d8037066dd9dd",
-      "recipe_sha256": "741a2ad95a8f3120b09a04d23cc7ea212d41eb648d8d7a98ad54d16e2b3290ab",
+      "srcurl": "https://github.com/hahwul/dalfox/archive/refs/tags/v3.4.0.tar.gz",
+      "sha256": "52403695812c933e4f266e18fe41a76ff587ad8d432a5d893abbd8d8242d8fcd",
+      "recipe_sha256": "3cd4674450de7fb02868e9397f7be026e42b5f2dbd28c6c489838e4be94747b5",
       "platform_independent": false,
       "depends": [
         "rust"

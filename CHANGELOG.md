@@ -87,6 +87,7 @@ and this project adheres to semantic versioning.
 - Package `viu` v1.6.1 → v1.8.0
 - Package `leaf` v1.29.3 → v1.29.4
 - Package `commix` v4.1 → v4.2
+- Package `dalfox` v3.3.0 → v3.4.0
 
 ---
 
