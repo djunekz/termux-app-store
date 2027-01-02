@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "repository": "https://github.com/djunekz/termux-app-store",
-  "generated_at": "2027-01-01T05:52:25.943032+00:00",
+  "generated_at": "2027-01-01T19:42:27.573420+00:00",
   "total": 87,
   "packages": [
     {
@@ -207,7 +207,7 @@
     },
     {
       "package": "broot",
-      "version": "1.63.0",
+      "version": "1.64.0",
       "maintainer": "@termux-app-store",
       "description": "A new way to see and navigate directory trees : https://dystroy.org/broot",
       "homepage": "https://github.com/Canop/broot",
@@ -215,9 +215,9 @@
       "download_size": "Unknown",
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
-      "srcurl": "https://github.com/Canop/broot/archive/refs/tags/v1.63.0.tar.gz",
-      "sha256": "e3543b9946ec281a30168ff8e5781775b9d5a7be38741ea56bd5edf2a7f2480a",
-      "recipe_sha256": "3b22a4e0b104455a68622d3d6c054bcf6696ac6e5a053b70d253d9e6f951af1d",
+      "srcurl": "https://github.com/Canop/broot/archive/refs/tags/v1.64.0.tar.gz",
+      "sha256": "bbe18883071cdef0e227768e89ff1c797450cd97449e02b007aab322ad3d9f44",
+      "recipe_sha256": "2d1f27ce3e12668082f78f8b5ff96f1a12300e4a5afb222c0da479fa812dc492",
       "platform_independent": false,
       "depends": [
         "rust"
@@ -360,7 +360,7 @@
     },
     {
       "package": "dalfox",
-      "version": "3.4.0",
+      "version": "3.4.1",
       "maintainer": "@termux-app-store",
       "description": "🌙🦊 Dalfox is a powerful open-source XSS scanner and utility focused on automation.",
       "homepage": "https://dalfox.hahwul.com",
@@ -368,9 +368,9 @@
       "download_size": "Unknown",
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
-      "srcurl": "https://github.com/hahwul/dalfox/archive/refs/tags/v3.4.0.tar.gz",
-      "sha256": "52403695812c933e4f266e18fe41a76ff587ad8d432a5d893abbd8d8242d8fcd",
-      "recipe_sha256": "3cd4674450de7fb02868e9397f7be026e42b5f2dbd28c6c489838e4be94747b5",
+      "srcurl": "https://github.com/hahwul/dalfox/archive/refs/tags/v3.4.1.tar.gz",
+      "sha256": "435e734e40ddff5d853b8633eb07d8ebc30eabb7d577e3501cb63eb510f9b28d",
+      "recipe_sha256": "8be0f7cbd782ab84c3e5b3b34459c7811a312eaeb9507973ef4fd983e44ac5f5",
       "platform_independent": false,
       "depends": [
         "rust"

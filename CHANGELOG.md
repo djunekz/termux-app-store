@@ -83,11 +83,11 @@ and this project adheres to semantic versioning.
 - Package `dust` v1.2.7 → v1.2.8
 - Package `dnsrecon` v1.6.3 → v1.7.0
 - Package `termux-tui` v2.9.5 → v3.1.1
-- Package `broot` v1.62.0 → v1.63.0
+- Package `broot` v1.62.0 → v1.64.0
 - Package `viu` v1.6.1 → v1.8.0
 - Package `leaf` v1.29.3 → v1.29.4
 - Package `commix` v4.1 → v4.2
-- Package `dalfox` v3.3.0 → v3.4.0
+- Package `dalfox` v3.3.0 → v3.4.1
 
 ---
 
