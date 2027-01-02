@@ -85,7 +85,7 @@ and this project adheres to semantic versioning.
 - Package `termux-tui` v2.9.5 → v3.1.1
 - Package `broot` v1.62.0 → v1.64.0
 - Package `viu` v1.6.1 → v1.8.0
-- Package `leaf` v1.29.3 → v1.29.4
+- Package `leaf` v1.29.3 → v1.29.5
 - Package `commix` v4.1 → v4.2
 - Package `dalfox` v3.3.0 → v3.4.1
 
