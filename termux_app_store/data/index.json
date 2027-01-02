@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "repository": "https://github.com/djunekz/termux-app-store",
-  "generated_at": "2027-01-02T05:20:22.988838+00:00",
+  "generated_at": "2027-01-02T05:45:18.658096+00:00",
   "total": 87,
   "packages": [
     {
@@ -855,7 +855,7 @@
     },
     {
       "package": "leaf",
-      "version": "1.29.4",
+      "version": "1.29.5",
       "maintainer": "@termux-app-store",
       "description": "Terminal Markdown previewer — GUI-like experience.",
       "homepage": "https://leaf.rivolink.mg",
@@ -864,8 +864,8 @@
       "installed_size": "Unknown",
       "source": "https://github.com/djunekz/termux-app-store",
       "srcurl": "https://github.com/RivoLink/leaf/archive/refs/tags/${TERMUX_PKG_VERSION}.tar.gz",
-      "sha256": "b212851d2c1e7528bf7d4ea03ddf8e16dea1530e485e35512dcf66ab35bf8c8f",
-      "recipe_sha256": "8c200445513ef8c426ff89e9767b84fe7b844a38a8625a24726e7196077b2cd0",
+      "sha256": "cad5ad5060dc5a1b3f33c8997337a196ae031bd1bec87c2aeb31ccf39f1c652f",
+      "recipe_sha256": "fcfdd77a2184bf86d9c66c881e6b16ae972f9b8f37e18c425e2866815b97ff87",
       "platform_independent": false,
       "depends": [
         "rust",
